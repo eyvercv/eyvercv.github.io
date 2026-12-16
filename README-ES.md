@@ -1,0 +1,127 @@
+<p align="center">
+  <img src="./.github/banner-es.png" alt="eyver.my" width="100%">
+</p>
+
+<p align="center">
+  <b>Portafolio personal de eyvercv, ingeniero de software centrado en el diseño.</b><br>
+  <i>Trabajos seleccionados, perfil, credenciales y contacto en una sola página estática, escrita a mano en HTML, CSS y JavaScript.</i><br>
+  <sub><a href="https://eyver.my/"><b>eyver.my</b></a> · la dirección de este repositorio; eyvercv.github.io redirige ahí</sub>
+</p>
+
+<p align="center">
+  <a href="#qué-es">Qué es</a> ·
+  <a href="#trabajos">Trabajos</a> ·
+  <a href="#diseño">Diseño</a> ·
+  <a href="#tecnología">Tecnología</a> ·
+  <a href="#ejecutarlo-en-local">Ejecutarlo en local</a>
+</p>
+
+<p align="center"><sub><a href="README.md">English</a> · Español · <a href="README-ZH.md">中文</a></sub></p>
+
+<p align="center">
+  <img src="./assets/screenshots/home-es.png" alt="Portada de eyver.my: filas de trabajos, perfil, archivo y contacto" width="900">
+</p>
+
+## Qué es
+
+El sitio es una sola página estática, sin compilación ni framework. Cada sección se abre como una fila desplegable con su propia URL limpia, como `eyver.my/youtube2md`, `eyver.my/about` o `eyver.my/contact`. Los visitantes llegan a la versión en inglés, y el selector ES/EN recuerda su elección.
+
+| Grupo | Sección | Ruta |
+| :-- | :-- | :-- |
+| Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| Trabajos | 02 · Monad | [`/monad`](https://eyver.my/monad) |
+| Trabajos | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
+| Trabajos | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
+| Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
+| Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
+| Perfil | 04 · Habilidades | [`/skills`](https://eyver.my/skills) |
+| Archivo | 01 · Credenciales | [`/certificates`](https://eyver.my/certificates) |
+| Contacto | 01 · Trabajemos juntos | [`/contact`](https://eyver.my/contact) |
+
+## Trabajos
+
+**Trabajo 01: [YouTube2MD](https://github.com/eyvercv/YouTube2MD).** Extensión de Chrome de código abierto que convierte publicaciones de YouTube, Instagram, TikTok y Facebook en Markdown limpio para un RAG local, y que también exporta a CSV y Excel. Funciona por completo en el navegador. En el sitio, la fila abre un carrusel de capturas, una descripción corta, la tecnología y enlaces al código y a la última versión.
+
+<p align="center">
+  <img src="./assets/screenshots/work-es.png" alt="Trabajo 01 abierto: carrusel de YouTube2MD, descripción, tecnología y enlaces" width="900">
+</p>
+
+<p align="center">
+  <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD: popup claro y oscuro en iPhone" width="445">
+  <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD: popup claro, oscuro y ajustes" width="445">
+</p>
+
+**Trabajo 02: [Monad](https://monad.lat).** App web instalable para entrenadores de fuerza y sus atletas: programación, competencias, nutrición y cobros del lado del entrenador; registro de series y comidas del lado del atleta, también sin conexión. La fila abre un vídeo del producto de 27 segundos y tres clips cortos de la app. El código es privado.
+
+<p align="center">
+  <img src="./assets/work/monad/panel.webp" alt="Monad: panel del entrenador" width="445">
+  <img src="./assets/work/monad/iphone.webp" alt="Monad: semana de entrenamiento del atleta en iPhone" width="445">
+</p>
+
+**Trabajo 03: [Grabo](https://eyver.my/media-downloader/).** Extensión de código abierto para Chrome y Edge: guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, con un motor local basado en yt-dlp para los vídeos en streaming. La fila abre un vídeo del producto de 17 segundos y tres imágenes.
+
+<p align="center">
+  <img src="./assets/work/grabo/portada.webp" alt="Grabo: panel lateral grabando un vídeo de YouTube" width="445">
+  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo: vídeo abierto, foto abierta y GIF animado" width="445">
+</p>
+
+**Trabajo 04: [Rostra Pro](https://rostrapro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 35 segundos y dos imágenes. El código es privado.
+
+<p align="center">
+  <img src="./assets/work/rostra-pro/portada.webp" alt="Rostra Pro: logo, lema y panel de recepción" width="445">
+  <img src="./assets/work/rostra-pro/pantallas.webp" alt="Rostra Pro: perfiles, inicio, socios y pagos" width="445">
+</p>
+
+## Diseño
+
+El nombre va en Archivo Extra Bold y todo lo demás en Chivo Mono, en mayúsculas con espaciado amplio. La paleta es un fondo blanco, tinta `#2E2E30` y un único acento rojo, `#FF2400`, reservado para la fila abierta, el enlace principal y el cubo 3D en CSS.
+
+Las filas se numeran por grupo (`TRABAJO 01`, `PERFIL 03`) y llevan una etiqueta entre paréntesis a la derecha. Solo hay una fila abierta a la vez, y el menú superior marca el grupo en el que estás. El archivo tiene un carrusel de credenciales con visor a pantalla completa, y el CV se abre en un diálogo en el idioma actual.
+
+<p align="center">
+  <img src="./assets/screenshots/contact-es.png" alt="Fila de contacto con correo, WhatsApp, agenda y formulario" width="900">
+</p>
+
+## Tecnología
+
+| Capa | Elección |
+| --- | --- |
+| Página | HTML, CSS y JavaScript en un `index.html`, sin compilación |
+| Rutas | una copia de `index.html` en cada carpeta de ruta, más `404.html` |
+| Contacto | formulario de Formspree con estado en línea |
+| Hosting | GitHub Pages desde `main`, dominio propio `eyver.my` (`CNAME`) |
+
+## Ejecutarlo en local
+
+En Windows, doble clic en **`start.bat`**: sirve la carpeta en `http://127.0.0.1:5500/` y abre el navegador, con Python si está instalado y, si no, con Node.js.
+
+```sh
+git clone https://github.com/eyvercv/eyvercv.github.io.git
+cd eyvercv.github.io
+python -m http.server 5500
+```
+
+Tras editar `index.html`, cópialo a cada carpeta de ruta y a `404.html` para que cada URL limpia sirva la misma página.
+
+## Publicación
+
+GitHub Pages publica `main`; cada push actualiza [eyver.my](https://eyver.my/).
+
+## Créditos
+
+Hecho por **eyvercv** ([@eyvercv](https://github.com/eyvercv)). Las capturas del sitio y de [YouTube2MD](https://github.com/eyvercv/YouTube2MD) usan datos de ejemplo.
+
+## Marca
+
+<p align="center">
+  <img src="./marca/imagenes/marca-portada-es.png" alt="eyvercv" width="900">
+</p>
+
+<p align="center">
+  <img src="./marca/imagenes/marca-paleta-es.png" alt="eyvercv: Marca" width="900">
+</p>
+
+<p align="center">
+  <a href="./marca/manual/manual-es.pdf"><b>Manual de marca (PDF)</b></a> · <a href="./marca/logo">Logotipo, isotipo, imagotipo e isologo</a> · <a href="./marca">iconos, ilustraciones, patrones y aplicaciones</a>
+</p>
