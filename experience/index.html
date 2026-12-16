@@ -332,8 +332,8 @@
           <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>Side Panel API</span><span>yt-dlp</span><span>Playwright</span></div>
         </div>
         <div class="links">
-          <a class="red" href="https://eyver.my/media-downloader/" target="_blank" rel="noopener"><span class="es">Ver la web y descargar ↗</span><span class="en">Website and download ↗</span></a>
-          <a href="https://github.com/eyvercv/media-downloader" target="_blank" rel="noopener"><span class="es">Ver el código ↗</span><span class="en">View the code ↗</span></a>
+          <a class="red" href="https://eyver.my/grabo/" target="_blank" rel="noopener"><span class="es">Ver la web y descargar ↗</span><span class="en">Website and download ↗</span></a>
+          <a href="https://github.com/eyvercv/grabo" target="_blank" rel="noopener"><span class="es">Ver el código ↗</span><span class="en">View the code ↗</span></a>
         </div>
       </div></div></div>
     </article>
@@ -589,11 +589,12 @@
   // URL limpia: eyvercv.github.io/plisto (sin #). Abierto como archivo local no se toca la URL.
   const setRoute = (id) => {
     if (location.protocol === 'file:') return;
-    history.replaceState(null, '', '/' + id);
+    history.replaceState(null, '', id === 'grabo' ? '/proyectos/grabo/' : '/' + id);
   };
   const routeId = () => location.protocol === 'file:' ? '' : decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, ''));
 
   const openById = (id) => {
+    if (id === 'proyectos/grabo') id = 'grabo';
     const it = document.getElementById(id);
     if (it && it.classList.contains('item') && !it.classList.contains('open')) toggle(it, { scroll: true });
   };

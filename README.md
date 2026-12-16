@@ -30,7 +30,7 @@ The site is one static page with no build step and no framework. Each section op
 | :-- | :-- | :-- |
 | Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Work | 02 · Monad | [`/monad`](https://eyver.my/monad) |
-| Work | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
+| Work | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Work | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
@@ -59,7 +59,7 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/monad/iphone.webp" alt="Monad: athlete training week on iPhone" width="445">
 </p>
 
-**Work 03: [Grabo](https://eyver.my/media-downloader/).** An open source extension for Chrome and Edge: one button saves the video, photo or GIF you have open on any website, with a local yt-dlp engine for streamed video. The row opens a 17-second product film and three images.
+**Work 03: [Grabo](https://eyver.my/grabo/).** An open source extension for Chrome and Edge: one button saves the video, photo or GIF you have open on any website, with a local yt-dlp engine for streamed video. The row opens a 17-second product film and three images.
 
 <p align="center">
   <img src="./assets/work/grabo/portada.webp" alt="Grabo: side panel recording a YouTube video" width="445">

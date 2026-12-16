@@ -30,7 +30,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | :-- | :-- | :-- |
 | Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Trabajos | 02 · Monad | [`/monad`](https://eyver.my/monad) |
-| Trabajos | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
+| Trabajos | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Trabajos | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
@@ -59,7 +59,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/monad/iphone.webp" alt="Monad: semana de entrenamiento del atleta en iPhone" width="445">
 </p>
 
-**Trabajo 03: [Grabo](https://eyver.my/media-downloader/).** Extensión de código abierto para Chrome y Edge: guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, con un motor local basado en yt-dlp para los vídeos en streaming. La fila abre un vídeo del producto de 17 segundos y tres imágenes.
+**Trabajo 03: [Grabo](https://eyver.my/grabo/).** Extensión de código abierto para Chrome y Edge: guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, con un motor local basado en yt-dlp para los vídeos en streaming. La fila abre un vídeo del producto de 17 segundos y tres imágenes.
 
 <p align="center">
   <img src="./assets/work/grabo/portada.webp" alt="Grabo: panel lateral grabando un vídeo de YouTube" width="445">

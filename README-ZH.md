@@ -30,7 +30,7 @@
 | :-- | :-- | :-- |
 | 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | 作品 | 02 · Monad | [`/monad`](https://eyver.my/monad) |
-| 作品 | 03 · Grabo | [`/grabo`](https://eyver.my/grabo) |
+| 作品 | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | 作品 | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
@@ -59,7 +59,7 @@
   <img src="./assets/work/monad/iphone.webp" alt="Monad：iPhone 上的运动员训练周" width="445">
 </p>
 
-**作品 03：[Grabo](https://eyver.my/media-downloader/)。** 适用于 Chrome 和 Edge 的开源扩展：一键保存你在任意网站上打开的视频、图片或 GIF，流媒体视频由本地 yt-dlp 引擎处理。这一行会展开 17 秒的产品短片和三张图片。
+**作品 03：[Grabo](https://eyver.my/grabo/)。** 适用于 Chrome 和 Edge 的开源扩展：一键保存你在任意网站上打开的视频、图片或 GIF，流媒体视频由本地 yt-dlp 引擎处理。这一行会展开 17 秒的产品短片和三张图片。
 
 <p align="center">
   <img src="./assets/work/grabo/portada.webp" alt="Grabo：侧边栏正在下载 YouTube 视频" width="445">
