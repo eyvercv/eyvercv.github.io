@@ -66,7 +66,7 @@
   <img src="./assets/work/grabo/pantallas.webp" alt="Grabo：打开的视频、打开的照片和 GIF 动图" width="445">
 </p>
 
-**作品 04：[Rostra Pro](https://rostrapro.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 35 秒的产品视频和两张图片。代码为私有。
+**作品 04：[Rostra Pro](https://rostra-pro.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 35 秒的产品视频和两张图片。代码为私有。
 
 <p align="center">
   <img src="./assets/work/rostra-pro/portada.webp" alt="Rostra Pro：标志、口号和前台仪表板" width="445">

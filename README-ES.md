@@ -66,7 +66,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/grabo/pantallas.webp" alt="Grabo: vídeo abierto, foto abierta y GIF animado" width="445">
 </p>
 
-**Trabajo 04: [Rostra Pro](https://rostrapro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 35 segundos y dos imágenes. El código es privado.
+**Trabajo 04: [Rostra Pro](https://rostra-pro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 35 segundos y dos imágenes. El código es privado.
 
 <p align="center">
   <img src="./assets/work/rostra-pro/portada.webp" alt="Rostra Pro: logo, lema y panel de recepción" width="445">
