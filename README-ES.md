@@ -41,15 +41,15 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 
 ## Trabajos
 
-**Trabajo 01: [YouTube2MD](https://github.com/eyvercv/YouTube2MD).** Extensión de Chrome de código abierto que convierte publicaciones de YouTube, Instagram, TikTok y Facebook en Markdown limpio para un RAG local, y que también exporta a CSV y Excel. Funciona por completo en el navegador. En el sitio, la fila abre un carrusel de capturas, una descripción corta, la tecnología y enlaces al código y a la última versión.
+**Trabajo 01: [YouTube2MD](https://github.com/eyvercv/YouTube2MD).** Extensión de Chrome de código abierto que convierte publicaciones de YouTube, Instagram, TikTok y Facebook en Markdown limpio para un RAG local, y que también exporta a CSV y Excel. Funciona por completo en el navegador. En el sitio, la fila abre un vídeo del producto de 23 segundos, tres clips cortos, una descripción corta, la tecnología y enlaces al código y a la última versión.
 
 <p align="center">
   <img src="./assets/screenshots/work-es.png" alt="Trabajo 01 abierto: carrusel de YouTube2MD, descripción, tecnología y enlaces" width="900">
 </p>
 
 <p align="center">
-  <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD: popup claro y oscuro en iPhone" width="445">
-  <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD: popup claro, oscuro y ajustes" width="445">
+  <img src="./assets/work/youtube2md/loop-a.webp" alt="YouTube2MD: un clic exporta el vídeo abierto a una nota limpia" width="445">
+  <img src="./assets/work/youtube2md/loop-c.webp" alt="YouTube2MD: la biblioteca en el popup, oscuro y claro" width="445">
 </p>
 
 **Trabajo 02: [Monad](https://monad.lat).** App web instalable para entrenadores de fuerza y sus atletas: programación, competencias, nutrición y cobros del lado del entrenador; registro de series y comidas del lado del atleta, también sin conexión. La fila abre un vídeo del producto de 27 segundos y tres clips cortos de la app. El código es privado.
@@ -59,18 +59,18 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/monad/iphone.webp" alt="Monad: semana de entrenamiento del atleta en iPhone" width="445">
 </p>
 
-**Trabajo 03: [Grabo](https://eyver.my/grabo/).** Extensión de código abierto para Chrome y Edge: guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, con un motor local basado en yt-dlp para los vídeos en streaming. La fila abre un vídeo del producto de 17 segundos y tres imágenes.
+**Trabajo 03: [Grabo](https://eyver.my/grabo/).** Extensión de código abierto para Chrome y Edge: guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, con un motor local basado en yt-dlp para los vídeos en streaming. La fila abre un vídeo del producto de 17 segundos y tres clips cortos.
 
 <p align="center">
-  <img src="./assets/work/grabo/portada.webp" alt="Grabo: panel lateral grabando un vídeo de YouTube" width="445">
-  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo: vídeo abierto, foto abierta y GIF animado" width="445">
+  <img src="./assets/work/grabo/loop-a.webp" alt="Grabo: panel lateral grabando un vídeo de YouTube" width="445">
+  <img src="./assets/work/grabo/loop-b.webp" alt="Grabo: lo que ves, en tu disco" width="445">
 </p>
 
-**Trabajo 04: [Rostra Pro](https://rostra-pro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 35 segundos y dos imágenes. El código es privado.
+**Trabajo 04: [Rostra Pro](https://rostra-pro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 35 segundos y tres clips cortos. El código es privado.
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/portada.webp" alt="Rostra Pro: logo, lema y panel de recepción" width="445">
-  <img src="./assets/work/rostra-pro/pantallas.webp" alt="Rostra Pro: perfiles, inicio, socios y pagos" width="445">
+  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: escaneo facial que descarta fotos y pantallas" width="445">
+  <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: cada entrada en recepción, en vivo" width="445">
 </p>
 
 ## Diseño

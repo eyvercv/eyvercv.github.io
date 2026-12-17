@@ -41,15 +41,15 @@
 
 ## 作品
 
-**作品 01：[YouTube2MD](https://github.com/eyvercv/YouTube2MD)。** 一个开源 Chrome 扩展，可将 YouTube、Instagram、TikTok 和 Facebook 的帖子转换为适用于本地 RAG 的整洁 Markdown，也支持导出 CSV 和 Excel。它完全在浏览器中运行。在网站上，这一行会展开截图轮播、简短介绍、技术栈，以及代码和最新版本的链接。
+**作品 01：[YouTube2MD](https://github.com/eyvercv/YouTube2MD)。** 一个开源 Chrome 扩展，可将 YouTube、Instagram、TikTok 和 Facebook 的帖子转换为适用于本地 RAG 的整洁 Markdown，也支持导出 CSV 和 Excel。它完全在浏览器中运行。在网站上，这一行会展开 23 秒的产品短片、三段短片、简短介绍、技术栈，以及代码和最新版本的链接。
 
 <p align="center">
   <img src="./assets/screenshots/work.png" alt="展开的作品 01：YouTube2MD 轮播、介绍、技术栈和链接" width="900">
 </p>
 
 <p align="center">
-  <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD：iPhone 上的浅色和深色弹窗" width="445">
-  <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD：浅色弹窗、深色弹窗和设置" width="445">
+  <img src="./assets/work/youtube2md/loop-a.webp" alt="YouTube2MD：一键把打开的视频导出为整洁笔记" width="445">
+  <img src="./assets/work/youtube2md/loop-c.webp" alt="YouTube2MD：弹窗中的资料库，深色和浅色" width="445">
 </p>
 
 **作品 02：[Monad](https://monad.lat)。** 面向力量教练及其运动员的可安装网页应用：教练端负责训练编排、比赛、营养和收费，运动员端记录每组训练和每餐饮食，离线也能使用。这一行会展开 27 秒的产品视频和三段应用短片。代码为私有。
@@ -59,18 +59,18 @@
   <img src="./assets/work/monad/iphone.webp" alt="Monad：iPhone 上的运动员训练周" width="445">
 </p>
 
-**作品 03：[Grabo](https://eyver.my/grabo/)。** 适用于 Chrome 和 Edge 的开源扩展：一键保存你在任意网站上打开的视频、图片或 GIF，流媒体视频由本地 yt-dlp 引擎处理。这一行会展开 17 秒的产品短片和三张图片。
+**作品 03：[Grabo](https://eyver.my/grabo/)。** 适用于 Chrome 和 Edge 的开源扩展：一键保存你在任意网站上打开的视频、图片或 GIF，流媒体视频由本地 yt-dlp 引擎处理。这一行会展开 17 秒的产品短片和三段短片。
 
 <p align="center">
-  <img src="./assets/work/grabo/portada.webp" alt="Grabo：侧边栏正在下载 YouTube 视频" width="445">
-  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo：打开的视频、打开的照片和 GIF 动图" width="445">
+  <img src="./assets/work/grabo/loop-a.webp" alt="Grabo：侧边栏正在下载 YouTube 视频" width="445">
+  <img src="./assets/work/grabo/loop-b.webp" alt="Grabo：所见即所存" width="445">
 </p>
 
-**作品 04：[Rostra Pro](https://rostra-pro.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 35 秒的产品视频和两张图片。代码为私有。
+**作品 04：[Rostra Pro](https://rostra-pro.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 35 秒的产品视频和三段短片。代码为私有。
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/portada.webp" alt="Rostra Pro：标志、口号和前台仪表板" width="445">
-  <img src="./assets/work/rostra-pro/pantallas.webp" alt="Rostra Pro：档案选择、首页、会员和付款" width="445">
+  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro：拒绝照片和屏幕的人脸扫描" width="445">
+  <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro：前台实时查看每次进入" width="445">
 </p>
 
 ## 设计

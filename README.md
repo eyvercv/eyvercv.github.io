@@ -41,15 +41,15 @@ The site is one static page with no build step and no framework. Each section op
 
 ## Work
 
-**Work 01: [YouTube2MD](https://github.com/eyvercv/YouTube2MD).** An open source Chrome extension that turns posts from YouTube, Instagram, TikTok and Facebook into clean Markdown for a local RAG, with CSV and Excel export as well. It runs entirely in the browser. On the site, the row opens a screenshot slider, a short description, the stack and links to the code and the latest release.
+**Work 01: [YouTube2MD](https://github.com/eyvercv/YouTube2MD).** An open source Chrome extension that turns posts from YouTube, Instagram, TikTok and Facebook into clean Markdown for a local RAG, with CSV and Excel export as well. It runs entirely in the browser. On the site, the row opens a 23-second product film, three short clips, a short description, the stack and links to the code and the latest release.
 
 <p align="center">
   <img src="./assets/screenshots/work.png" alt="Work 01 open: YouTube2MD slider, description, stack and links" width="900">
 </p>
 
 <p align="center">
-  <img src="./assets/work/youtube2md/portada.webp" alt="YouTube2MD: light and dark popup on iPhone" width="445">
-  <img src="./assets/work/youtube2md/pantallas.webp" alt="YouTube2MD: light popup, dark popup and settings" width="445">
+  <img src="./assets/work/youtube2md/loop-a.webp" alt="YouTube2MD: one click exports the open video to a clean note" width="445">
+  <img src="./assets/work/youtube2md/loop-c.webp" alt="YouTube2MD: the library in the popup, dark and light" width="445">
 </p>
 
 **Work 02: [Monad](https://monad.lat).** An installable web app for strength coaches and their athletes: programming, competitions, nutrition and billing on the coach side, set and meal logging on the athlete side, offline included. The row opens a 27-second product film and three short app clips. The code is private.
@@ -59,18 +59,18 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/monad/iphone.webp" alt="Monad: athlete training week on iPhone" width="445">
 </p>
 
-**Work 03: [Grabo](https://eyver.my/grabo/).** An open source extension for Chrome and Edge: one button saves the video, photo or GIF you have open on any website, with a local yt-dlp engine for streamed video. The row opens a 17-second product film and three images.
+**Work 03: [Grabo](https://eyver.my/grabo/).** An open source extension for Chrome and Edge: one button saves the video, photo or GIF you have open on any website, with a local yt-dlp engine for streamed video. The row opens a 17-second product film and three short clips.
 
 <p align="center">
-  <img src="./assets/work/grabo/portada.webp" alt="Grabo: side panel recording a YouTube video" width="445">
-  <img src="./assets/work/grabo/pantallas.webp" alt="Grabo: open video, open photo and animated GIF" width="445">
+  <img src="./assets/work/grabo/loop-a.webp" alt="Grabo: side panel recording a YouTube video" width="445">
+  <img src="./assets/work/grabo/loop-b.webp" alt="Grabo: what you see, on your disk" width="445">
 </p>
 
-**Work 04: [Rostra Pro](https://rostra-pro.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 35-second product film and two images. The code is private.
+**Work 04: [Rostra Pro](https://rostra-pro.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 35-second product film and three short clips. The code is private.
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/portada.webp" alt="Rostra Pro: logo, tagline and front-desk dashboard" width="445">
-  <img src="./assets/work/rostra-pro/pantallas.webp" alt="Rostra Pro: profiles, home, members and payments" width="445">
+  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: a face scan that rejects photos and screens" width="445">
+  <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: every entry at the front desk, live" width="445">
 </p>
 
 ## Design
