@@ -33,6 +33,7 @@
 | 作品 | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | 作品 | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | 作品 | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
+| 作品 | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -80,6 +81,8 @@
   <img src="./assets/work/alvuelo/loop-a.webp" alt="Alvuelo：边说边出文字" width="445">
   <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo：应用界面" width="445">
 </p>
+
+**[Talvoz](https://talvoz.web.app/)** · 在浏览器中使用经授权的声音样本，通过本机 CPU 合成西班牙语语音并下载 WAV 文件。
 
 ## 设计
 

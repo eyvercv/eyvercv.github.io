@@ -33,6 +33,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Work | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | Work | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
+| Work | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -80,6 +81,8 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/alvuelo/loop-a.webp" alt="Alvuelo: the text appears while you speak" width="445">
   <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo: the app" width="445">
 </p>
+
+**[Talvoz](https://talvoz.web.app/)** · A browser studio for voice cloning in Spanish. Generate and download a WAV file on your CPU using a voice you have permission to use.
 
 ## Design
 

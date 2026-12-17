@@ -33,6 +33,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Trabajos | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Trabajos | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
 | Trabajos | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
+| Trabajos | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -80,6 +81,8 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/alvuelo/loop-a.webp" alt="Alvuelo: el texto aparece mientras hablas" width="445">
   <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo: la app" width="445">
 </p>
+
+**[Talvoz](https://talvoz.web.app/)** · Estudio de clonación de voz en español. Graba una muestra autorizada y genera un WAV en la CPU del dispositivo.
 
 ## Diseño
 
