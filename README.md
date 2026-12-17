@@ -66,10 +66,10 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/grabo/loop-b.webp" alt="Grabo: what you see, on your disk" width="445">
 </p>
 
-**Work 04: [Rostra Pro](https://rostra-pro.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 35-second product film and three short clips. The code is private.
+**Work 04: [Rostra Pro](https://rostra-pro.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 32-second product film and three short clips. The code is private.
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: a face scan that rejects photos and screens" width="445">
+  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: the plan is paid up and the turnstile opens" width="445">
   <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: every entry at the front desk, live" width="445">
 </p>
 
