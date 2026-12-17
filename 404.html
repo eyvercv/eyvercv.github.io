@@ -362,6 +362,31 @@
       </div></div></div>
     </article>
 
+    <!-- WORK 05 -->
+    <article class="item" id="alvuelo" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-alvuelo">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 05:</span><span>Alvuelo</span></span>
+        <span class="tag"><span class="es">(App de Windows, dictado por voz)</span><span class="en">(Windows app, voice dictation)</span></span>
+      </button>
+      <div class="panel" id="p-alvuelo"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/alvuelo/video.mp4" poster="assets/work/alvuelo/video.webp" muted loop playsinline preload="none" aria-label="Alvuelo: product film, you speak and it is already written"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/loop-a.mp4" poster="assets/work/alvuelo/loop-a.webp" muted loop playsinline preload="none" aria-label="Alvuelo: the words appear while you speak and land in the message"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/loop-b.mp4" poster="assets/work/alvuelo/loop-b.webp" muted loop playsinline preload="none" aria-label="Alvuelo: history, models and settings in the app"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/loop-c.mp4" poster="assets/work/alvuelo/loop-c.webp" muted loop playsinline preload="none" aria-label="Alvuelo: logo and tagline"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>App de dictado por voz para Windows, en Rust y de código abierto.</strong> Pulsas una tecla, hablas y el texto aparece donde tengas el cursor. Transcribe mientras hablas: en un portátil sin tarjeta gráfica dedicada tarda unos 0,3 segundos desde que sueltas la tecla. La voz se procesa en el equipo, sin servidor ni cuenta. Tiene interfaz, tarjeta de dictado e instalador animado propios, 78 modelos de voz para elegir, historial y 29 idiomas.</p>
+          <p class="en"><strong>Open source voice dictation app for Windows, built in Rust.</strong> Press a key, speak, and the text lands wherever your cursor is. It transcribes while you speak: on a laptop with no dedicated graphics card it takes about 0.3 seconds from letting go of the key. Your voice is processed on the computer, with no server or account. It has its own interface, dictation card and animated installer, 78 speech models to choose from, history and 29 languages.</p>
+          <div class="chips"><span>Rust</span><span>egui</span><span>Direct2D</span><span>Tauri</span><span>ggml</span><span>Vulkan</span><span>Windows</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://eyver.my/alvuelo/" target="_blank" rel="noopener"><span class="es">Ver la web y descargar ↗</span><span class="en">Website and download ↗</span></a>
+          <a href="https://github.com/eyvercv/alvuelo" target="_blank" rel="noopener"><span class="es">Ver el código ↗</span><span class="en">View the code ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
     <!-- PROFILE 01 -->
     <article class="item" id="about" data-group="profile">
       <button class="row" type="button" aria-expanded="false" aria-controls="p-about">
@@ -590,12 +615,12 @@
   // URL limpia: eyvercv.github.io/plisto (sin #). Abierto como archivo local no se toca la URL.
   const setRoute = (id) => {
     if (location.protocol === 'file:') return;
-    history.replaceState(null, '', id === 'grabo' ? '/proyectos/grabo/' : '/' + id);
+    history.replaceState(null, '', /^(grabo|alvuelo)$/.test(id) ? `/proyectos/${id}/` : '/' + id);
   };
   const routeId = () => location.protocol === 'file:' ? '' : decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, ''));
 
   const openById = (id) => {
-    if (id === 'proyectos/grabo') id = 'grabo';
+    id = id.replace('proyectos/', '');
     const it = document.getElementById(id);
     if (it && it.classList.contains('item') && !it.classList.contains('open')) toggle(it, { scroll: true });
   };

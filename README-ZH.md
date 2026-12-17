@@ -32,6 +32,7 @@
 | 作品 | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | 作品 | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | 作品 | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| 作品 | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -71,6 +72,13 @@
 <p align="center">
   <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro：会员费有效，闸机开门" width="445">
   <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro：前台实时查看每次进入" width="445">
+</p>
+
+**作品 05：[Alvuelo](https://eyver.my/alvuelo/)。** 用 Rust 编写的开源 Windows 语音听写应用：按下按键，开口说话，文字就出现在光标处，声音不会离开电脑。这一行会展开 22 秒的产品短片和三段短片。
+
+<p align="center">
+  <img src="./assets/work/alvuelo/loop-a.webp" alt="Alvuelo：边说边出文字" width="445">
+  <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo：应用界面" width="445">
 </p>
 
 ## 设计

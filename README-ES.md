@@ -32,6 +32,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Trabajos | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | Trabajos | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Trabajos | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| Trabajos | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -71,6 +72,13 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 <p align="center">
   <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: el plan está al día y el torniquete abre" width="445">
   <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: cada entrada en recepción, en vivo" width="445">
+</p>
+
+**Trabajo 05: [Alvuelo](https://eyver.my/alvuelo/).** App de dictado por voz para Windows hecha en Rust y de código abierto: pulsas una tecla, hablas y el texto aparece donde tengas el cursor, sin que la voz salga del equipo. La fila abre un vídeo del producto de 22 segundos y tres clips cortos.
+
+<p align="center">
+  <img src="./assets/work/alvuelo/loop-a.webp" alt="Alvuelo: el texto aparece mientras hablas" width="445">
+  <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo: la app" width="445">
 </p>
 
 ## Diseño

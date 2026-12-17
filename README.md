@@ -32,6 +32,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | Work | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Work | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| Work | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -71,6 +72,13 @@ The site is one static page with no build step and no framework. Each section op
 <p align="center">
   <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: the plan is paid up and the turnstile opens" width="445">
   <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: every entry at the front desk, live" width="445">
+</p>
+
+**Work 05: [Alvuelo](https://eyver.my/alvuelo/).** An open source voice dictation app for Windows, built in Rust: press a key, speak, and the text lands wherever your cursor is, without your voice leaving the computer. The row opens a 22-second product film and three short clips.
+
+<p align="center">
+  <img src="./assets/work/alvuelo/loop-a.webp" alt="Alvuelo: the text appears while you speak" width="445">
+  <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo: the app" width="445">
 </p>
 
 ## Design
