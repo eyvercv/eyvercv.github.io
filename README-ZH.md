@@ -31,7 +31,7 @@
 | 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | 作品 | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | 作品 | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
-| 作品 | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| 作品 | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | 作品 | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | 作品 | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
@@ -68,11 +68,11 @@
   <img src="./assets/work/grabo/loop-b.webp" alt="Grabo：所见即所存" width="445">
 </p>
 
-**作品 04：[Rostra Pro](https://rostra-pro.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 32 秒的产品视频和三段短片。代码为私有。
+**作品 04：[Pasa](https://pasa.web.app)。** 健身房闸机的人脸门禁：带摄像头的电脑识别每位会员，拒绝照片和屏幕，仅在会籍已付费时放行，网页后台管理会员、付款、套餐和门店。生物特征数据不会离开这台电脑。这一行会展开 32 秒的产品视频和三段短片。代码为私有。
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro：会员费有效，闸机开门" width="445">
-  <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro：前台实时查看每次进入" width="445">
+  <img src="./assets/work/pasa/loop-a.webp" alt="Pasa：会员费有效，闸机开门" width="445">
+  <img src="./assets/work/pasa/loop-b.webp" alt="Pasa：前台实时查看每次进入" width="445">
 </p>
 
 **作品 05：[Alvuelo](https://eyver.my/alvuelo/)。** 用 Rust 编写的开源 Windows 语音听写应用：按下按键，开口说话，文字就出现在光标处，声音不会离开电脑。这一行会展开 22 秒的产品短片和三段短片。

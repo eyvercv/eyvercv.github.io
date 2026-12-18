@@ -31,7 +31,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Trabajos | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | Trabajos | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
-| Trabajos | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| Trabajos | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | Trabajos | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Trabajos | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
@@ -68,11 +68,11 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/grabo/loop-b.webp" alt="Grabo: lo que ves, en tu disco" width="445">
 </p>
 
-**Trabajo 04: [Rostra Pro](https://rostra-pro.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 32 segundos y tres clips cortos. El código es privado.
+**Trabajo 04: [Pasa](https://pasa.web.app).** Control de acceso facial para el torniquete de un gimnasio: un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, y un panel web gestiona socios, pagos, planes y sedes. La biometría nunca sale del PC. La fila abre un vídeo del producto de 32 segundos y tres clips cortos. El código es privado.
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: el plan está al día y el torniquete abre" width="445">
-  <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: cada entrada en recepción, en vivo" width="445">
+  <img src="./assets/work/pasa/loop-a.webp" alt="Pasa: el plan está al día y el torniquete abre" width="445">
+  <img src="./assets/work/pasa/loop-b.webp" alt="Pasa: cada entrada en recepción, en vivo" width="445">
 </p>
 
 **Trabajo 05: [Alvuelo](https://eyver.my/alvuelo/).** App de dictado por voz para Windows hecha en Rust y de código abierto: pulsas una tecla, hablas y el texto aparece donde tengas el cursor, sin que la voz salga del equipo. La fila abre un vídeo del producto de 22 segundos y tres clips cortos.

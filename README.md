@@ -31,7 +31,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
 | Work | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | Work | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
-| Work | 04 · Rostra Pro | [`/rostra-pro`](https://eyver.my/rostra-pro) |
+| Work | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | Work | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Work | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
@@ -68,11 +68,11 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/grabo/loop-b.webp" alt="Grabo: what you see, on your disk" width="445">
 </p>
 
-**Work 04: [Rostra Pro](https://rostra-pro.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 32-second product film and three short clips. The code is private.
+**Work 04: [Pasa](https://pasa.web.app).** Face access control for a gym turnstile: a PC with a webcam recognizes each member, rejects photos and screens, and opens only when their plan is paid, while a web dashboard manages members, payments, plans and locations. Biometrics never leave the PC. The row opens a 32-second product film and three short clips. The code is private.
 
 <p align="center">
-  <img src="./assets/work/rostra-pro/loop-a.webp" alt="Rostra Pro: the plan is paid up and the turnstile opens" width="445">
-  <img src="./assets/work/rostra-pro/loop-b.webp" alt="Rostra Pro: every entry at the front desk, live" width="445">
+  <img src="./assets/work/pasa/loop-a.webp" alt="Pasa: the plan is paid up and the turnstile opens" width="445">
+  <img src="./assets/work/pasa/loop-b.webp" alt="Pasa: every entry at the front desk, live" width="445">
 </p>
 
 **Work 05: [Alvuelo](https://eyver.my/alvuelo/).** An open source voice dictation app for Windows, built in Rust: press a key, speak, and the text lands wherever your cursor is, without your voice leaving the computer. The row opens a 22-second product film and three short clips.
