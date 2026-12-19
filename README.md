@@ -34,6 +34,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | Work | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Work | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
+| Work | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -82,7 +83,13 @@ The site is one static page with no build step and no framework. Each section op
   <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo: the app" width="445">
 </p>
 
-**[Talvoz](https://talvoz.web.app/)** · A browser studio for voice cloning in Spanish. Generate and download a WAV file on your CPU using a voice you have permission to use.
+**06 · [Talvoz](https://talvoz.web.app/)** · A browser studio for speech synthesis and dubbing with WAV and SRT export.
+
+**07 · [Tamiz](https://eyver.my/tamiz/)** · A Chrome and Edge extension that filters distractions on YouTube.
+
+Each project includes a 20-second film and three clips.
+
+*Big Buck Bunny* © 2008, [Blender Foundation](https://www.bigbuckbunny.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## Design
 

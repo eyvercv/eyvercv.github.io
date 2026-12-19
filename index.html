@@ -211,10 +211,20 @@
   @keyframes cv-in { from { opacity: 0; transform: translateY(12px); } }
   @media (prefers-reduced-motion: reduce) { dialog.cv[open] { animation: none; } }
 
-  #alvuelo .slider { height: auto; aspect-ratio: 16/9; background: #151218; }
-  #alvuelo .nav-btns { top: 50%; bottom: auto; width: calc(100% - 12px); transform: translate(-50%, -50%); justify-content: space-between; pointer-events: none; }
-  #alvuelo .nav-btns button { pointer-events: auto; border-radius: 50%; background: #15121899; color: white; }
-  #alvuelo video { object-fit: contain; }
+
+  .item[data-group="work"] .slider { height: auto; aspect-ratio: 16/9; background: #151218; }
+  .item[data-group="work"] .nav-btns {
+    bottom: 6px; gap: 0; padding: 0 2px; border-radius: 24px;
+    background: rgb(15 15 17 / 66%); backdrop-filter: blur(12px);
+  }
+  .item[data-group="work"] .nav-btns button {
+    width: 44px; height: 44px; border-radius: 50%; color: white; background: transparent;
+    font: 26px/1 Arial, sans-serif; padding: 0 0 3px;
+  }
+  .item[data-group="work"] .nav-btns button:is(:hover,:focus-visible) { opacity: 1; background: #ffffff29; }
+  .item[data-group="work"] .nav-btns button:focus-visible { outline: 2px solid white; outline-offset: -4px; }
+  .item[data-group="work"] video { cursor: pointer; object-fit: contain; }
+  @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
   .slide video { width: 100%; height: 100%; object-fit: cover; display: block; }
   .form-status { margin-top: 12px; text-transform: uppercase; font-weight: 700; min-height: 18px; }
   .form-status.ok { color: var(--ink); }
@@ -374,7 +384,7 @@
       </button>
       <div class="panel" id="p-alvuelo"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/alvuelo/video.mp4?v=120" poster="assets/work/alvuelo/video.webp?v=120" controls muted loop playsinline preload="none" aria-label="Alvuelo · Dictado en vivo para Windows"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/video.mp4?v=120" poster="assets/work/alvuelo/video.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo · Dictado en vivo para Windows"></video></div>
           <div class="slide"><video src="assets/work/alvuelo/loop-a.mp4?v=120" poster="assets/work/alvuelo/loop-a.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo: the words appear while you speak and land in the message"></video></div>
           <div class="slide"><video src="assets/work/alvuelo/loop-b.mp4?v=120" poster="assets/work/alvuelo/loop-b.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo: history, models and settings in the app"></video></div>
           <div class="slide"><video src="assets/work/alvuelo/loop-c.mp4?v=120" poster="assets/work/alvuelo/loop-c.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo · Gratis para Windows"></video></div>
@@ -399,16 +409,44 @@
       </button>
       <div class="panel" id="p-talvoz"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/talvoz/video.mp4" poster="assets/work/talvoz/video.webp" muted loop playsinline preload="none" aria-label="Talvoz · Dos tomas sintéticas con la misma voz"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/video.mp4" poster="assets/work/talvoz/video.webp" muted loop playsinline preload="none" aria-label="Talvoz · Tal como suenas"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/loop-a.mp4" poster="assets/work/talvoz/loop-a.webp" muted loop playsinline preload="none" aria-label="Talvoz · De las ocho a las nueve"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/loop-b.mp4" poster="assets/work/talvoz/loop-b.webp" muted loop playsinline preload="none" aria-label="Talvoz · Guion"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/loop-c.mp4" poster="assets/work/talvoz/loop-c.webp" muted loop playsinline preload="none" aria-label="Talvoz · Grabación de voz"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>Una frase distinta, con tu propia voz.</strong> Graba unos segundos o sube una muestra autorizada. Corrige el guion, escucha el resultado en español y descarga el WAV. La síntesis se ejecuta en la CPU del dispositivo. La voz y el texto se quedan en el navegador.</p>
-          <p class="en"><strong>Change a line and keep your voice.</strong> Record a few seconds or upload an authorized sample. Edit the script, listen in Spanish and download the WAV. Speech runs on your CPU and your voice and script stay in the browser.</p>
+          <p class="es"><strong>Una frase distinta, con tu propia voz.</strong> Graba unos segundos o sube una muestra autorizada. Corrige el guion o dobla un vídeo y descarga el WAV con sus subtítulos SRT. La síntesis se ejecuta en la CPU del dispositivo. Tú eliges qué tomas guardar en tu cuenta.</p>
+          <p class="en"><strong>Change a line and keep your voice.</strong> Record a few seconds or upload an authorized sample. Edit the script or dub a video and download the WAV and SRT subtitles. Speech synthesis runs on your CPU. You choose which takes to save to your account.</p>
           <div class="chips"><span>JavaScript</span><span>Web Audio</span><span>ONNX</span><span>WebAssembly</span><span>Firebase</span></div>
         </div>
         <div class="links">
           <a class="red" href="https://talvoz.web.app/" target="_blank" rel="noopener"><span class="es">Ver Talvoz ↗</span><span class="en">Visit Talvoz ↗</span></a>
           <a href="https://talvoz.web.app/estudio" target="_blank" rel="noopener"><span class="es">Abrir estudio ↗</span><span class="en">Open studio ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 07 -->
+    <article class="item" id="tamiz" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-tamiz">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 07:</span><span>Tamiz</span></span>
+        <span class="tag"><span class="es">(Extensión de Chrome)</span><span class="en">(Chrome extension)</span></span>
+      </button>
+      <div class="panel" id="p-tamiz"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/tamiz/video.mp4" poster="assets/work/tamiz/video.webp" muted loop playsinline preload="none" aria-label="Tamiz · YouTube, sin lo que sobra"></video></div>
+          <div class="slide"><video src="assets/work/tamiz/loop-a.mp4" poster="assets/work/tamiz/loop-a.webp" muted loop playsinline preload="none" aria-label="Tamiz · YouTube antes y después"></video></div>
+          <div class="slide"><video src="assets/work/tamiz/loop-b.mp4" poster="assets/work/tamiz/loop-b.webp" muted loop playsinline preload="none" aria-label="Tamiz · Filtro de vídeos relacionados"></video></div>
+          <div class="slide"><video src="assets/work/tamiz/loop-c.mp4" poster="assets/work/tamiz/loop-c.webp" muted loop playsinline preload="none" aria-label="Tamiz · Títulos y audio originales"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>YouTube, sin lo que sobra.</strong> Tamiz oculta Shorts y permite quitar los comentarios, las recomendaciones y la reproducción automática. Puedes recuperar los títulos y el audio originales o copiar un fotograma sin salir del vídeo. El interruptor general pausa los filtros y conserva tus herramientas.</p>
+          <p class="en"><strong>YouTube, minus the noise.</strong> Tamiz hides Shorts and lets you turn off comments, recommendations and autoplay. Restore original titles and audio or copy a frame from the player. Pause the filters at any time and keep your tools active.</p>
+          <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>CSS</span><span>Playwright</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://eyver.my/tamiz/" target="_blank" rel="noopener"><span class="es">Ver la web ↗</span><span class="en">Website ↗</span></a>
+          <a href="tamiz/tamiz.zip" download><span class="es">Descargar ZIP ↓</span><span class="en">Download ZIP ↓</span></a>
         </div>
       </div></div></div>
     </article>
@@ -606,6 +644,14 @@
   };
   const setLang = (lang) => {
     html.lang = lang;
+    document.querySelectorAll('#tamiz video, #talvoz video').forEach(video => {
+      const src = video.getAttribute('src');
+      const next = src.replace(/(work\/(?:tamiz|talvoz)\/)(?:en\/)?/, lang === 'en' ? '$1en/' : '$1');
+      if (src === next) return;
+      video.src = next;
+      video.poster = next.replace('.mp4', '.webp');
+      if (video === activeVideo) playVideo(video, video.muted === false);
+    });
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
     document.querySelectorAll('[data-ph-es]').forEach(el => el.placeholder = el.dataset[lang === 'es' ? 'phEs' : 'phEn']);
     store.set('lang', lang);
@@ -623,51 +669,73 @@
 
   /* ---------- Filas desplegables (una abierta a la vez) ---------- */
   const items = [...document.querySelectorAll('.item')];
-  const playback = new IntersectionObserver(entries => {
-    for (const { target, intersectionRatio } of entries) {
-      if (intersectionRatio >= .5 && target.closest('.item').classList.contains('open')) {
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) target.play().catch(() => {});
-      } else {
-        target.pause();
-        target.muted = true;
-      }
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let activeVideo = null;
+  const playVideo = (video, sound) => {
+    if (activeVideo !== video) activeVideo?.pause();
+    activeVideo = video;
+    if (!video) return;
+    video.muted = !sound;
+    video.play().catch(error => {
+      if (activeVideo !== video || error.name !== 'NotAllowedError' || video.muted) return;
+      video.muted = true;
+      video.play().catch(() => {});
+    });
+  };
+  function toggleVideo(video) {
+    if (video.paused || video.muted) {
+      video.closest('.item').dataset.sound = 'true';
+      playVideo(video, true);
     }
-  }, { threshold: .5 });
-  document.querySelectorAll('#alvuelo video').forEach(v => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) v.controls = true;
-    playback.observe(v);
+    else video.pause();
+  }
+  document.querySelectorAll('.slide video').forEach(video => {
+    video.setAttribute('role', 'button');
+    video.tabIndex = -1;
+    video.addEventListener('click', () => toggleVideo(video));
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) activeVideo?.pause();
   });
   const navLinks = [...document.querySelectorAll('.nav a[data-group]')];
-  const toggle = (item, { scroll = false } = {}) => {
+  const toggle = (item, { scroll = false, sound = false } = {}) => {
     const willOpen = !item.classList.contains('open');
     items.forEach(it => {
       const on = it === item && willOpen;
       it.classList.toggle('open', on);
       it.querySelector('.row').setAttribute('aria-expanded', String(on));
-      if (it.id !== 'alvuelo') it.querySelectorAll('video').forEach(v => { if (on) v.play().catch(() => {}); else v.pause(); });
+      if (!on) delete it.dataset.sound;
     });
+    const first = willOpen && item.querySelector('video');
+    playVideo(null);
+    if (first) {
+      item.dataset.sound = String(sound);
+      item.querySelector('.track').scrollTo({ left: 0, behavior: 'instant' });
+      first.currentTime = 0;
+      if (sound || !reduced.matches) playVideo(first, sound);
+    }
     navLinks.forEach(a => a.classList.toggle('is-active', willOpen && a.dataset.group === item.dataset.group));
     setRoute(willOpen ? item.id : '');
     if (willOpen && scroll) setTimeout(() => item.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
   };
-  items.forEach(it => it.querySelector('.row').addEventListener('click', () => toggle(it)));
+  items.forEach(it => it.querySelector('.row').addEventListener('click', () => toggle(it, { sound: true })));
 
   // URL limpia: eyvercv.github.io/plisto (sin #). Abierto como archivo local no se toca la URL.
   const setRoute = (id) => {
     if (location.protocol === 'file:') return;
-    history.replaceState(null, '', /^(grabo|alvuelo)$/.test(id) ? `/proyectos/${id}/` : '/' + id);
+    history.replaceState(null, '', /^(grabo|alvuelo|tamiz)$/.test(id) ? `/proyectos/${id}/` : '/' + id);
   };
   const routeId = () => location.protocol === 'file:' ? '' : decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, ''));
 
-  const openById = (id) => {
+  const openById = (id, sound = false) => {
     id = id.replace('proyectos/', '');
     const it = document.getElementById(id);
-    if (it && it.classList.contains('item') && !it.classList.contains('open')) toggle(it, { scroll: true });
+    if (it && it.classList.contains('item') && !it.classList.contains('open')) toggle(it, { scroll: true, sound });
   };
   document.querySelectorAll('a[href^="/"]').forEach(a => a.addEventListener('click', (e) => {
     const id = a.getAttribute('href').slice(1);
     e.preventDefault();
-    if (id) return openById(id);
+    if (id) return openById(id, true);
     // «/»: cierra lo abierto y vuelve arriba
     const open = items.find(it => it.classList.contains('open'));
     if (open) toggle(open);
@@ -714,15 +782,38 @@
     if (slides.length < 2) nav.style.display = 'none';
     const current = () => Math.round(track.scrollLeft / track.clientWidth);
     const go = i => track.scrollTo({ left: ((i + slides.length) % slides.length) * track.clientWidth });
+    const item = slider.closest('.item');
+    let previous = 0;
     const update = () => {
       const i = current();
+      if (i !== previous && !slider.hasAttribute('data-captions') && item.classList.contains('open')) {
+        const video = slides[i]?.querySelector('video');
+        if (video) {
+          video.currentTime = 0;
+          playVideo(video, item.dataset.sound === 'true');
+        }
+      }
+      previous = i;
       if (slider.hasAttribute('data-captions')) { certIndex = i; renderCaption(); }
     };
     nav.children[0].addEventListener('click', () => go(current() - 1));
     nav.children[1].addEventListener('click', () => go(current() + 1));
-    track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    if (slider.hasAttribute('data-captions')) track.addEventListener('scroll', update, { passive: true });
+    else {
+      let timer;
+      track.addEventListener('scroll', () => {
+        if (item.classList.contains('open') && current() !== previous) activeVideo?.pause();
+        clearTimeout(timer);
+        timer = setTimeout(update, 90);
+      }, { passive: true });
+    }
     slider.tabIndex = 0;
+    if (slider.querySelector('video')) slider.setAttribute('aria-keyshortcuts', 'Space Enter ArrowLeft ArrowRight');
     slider.addEventListener('keydown', e => {
+      if (e.target === slider && (e.key === ' ' || e.key === 'Enter')) {
+        const video = slides[current()]?.querySelector('video');
+        if (video) { e.preventDefault(); toggleVideo(video); }
+      }
       if (e.key === 'ArrowRight') go(current() + 1);
       if (e.key === 'ArrowLeft') go(current() - 1);
     });

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Elige qué ver en YouTube. Tamiz filtra Shorts y recomendaciones, recupera el audio original y copia fotogramas en Chrome y Edge.">
+<title>Tamiz · YouTube, sin lo que sobra.</title>
+<link rel="icon" href="icono.svg">
+<link rel="preload" as="font" href="hanken.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tamiz.css">
+<script defer src="glass.js"></script>
+</head>
+<body>
+<nav aria-label="Tamiz">
+ <span class="glass" data-svg-glass aria-hidden="true"></span>
+ <a class="brand" href="./" aria-label="Tamiz, inicio"><img src="simbolo.svg" width="48" height="48" alt="">tam<span>ı</span>z</a>
+ <a href="tamiz.zip" download class="cta">Descargar ZIP <span aria-hidden="true">↓</span></a>
+</nav>
+<main>
+<header>
+ <div>
+  <h1>YouTube,<br><em>sin lo que<br>sobra.</em></h1>
+  <p>Oculta los Shorts y las recomendaciones. Escucha la voz original y guarda el fotograma que te interesa.</p>
+  <a href="tamiz.zip" download class="cta">Descargar ZIP <span aria-hidden="true">↓</span></a>
+  <small>Gratis para Chrome y Edge · v2.0.0</small>
+ </div>
+ <figure>
+  <div class="screen"><img src="sin.webp" alt="YouTube con la columna de recomendaciones"><img id="after" src="filtrado.webp" alt="El mismo vídeo centrado y sin recomendaciones"></div>
+  <figcaption><button type="button" role="switch" aria-checked="true" aria-controls="after">Ocultar relacionados <span></span></button></figcaption>
+ </figure>
+</header>
+<button class="film" aria-label="Reproducir el anuncio de Tamiz"><video playsinline preload="none" poster="../assets/work/tamiz/video.webp" src="../assets/work/tamiz/video.mp4" aria-label="Anuncio de Tamiz, 20 segundos. El panel permite ocultar vídeos relacionados y recuperar títulos y audio originales."></video><span>Ver anuncio · 20 s</span></button>
+<small class="credit"><a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">Big Buck Bunny</a> © 2008, Blender Foundation / <a href="https://www.bigbuckbunny.org/">www.bigbuckbunny.org</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small>
+<section class="moments">
+ <h2>Tú decides<br><em>qué se queda.</em></h2>
+ <article><div><h3>Quita la columna lateral.</h3><p>Activa «Relacionados» en Distracciones. Si quieres leer los comentarios, deja su filtro apagado. Cada ajuste se aplica en las pestañas abiertas.</p></div><div class="crop"><img src="despues-es.webp" alt="Filtros independientes para vídeos relacionados, comentarios y chat"></div></article>
+ <article><div><h3>Escucha el audio original.</h3><p>En Tu YouTube, activa «Audio original» para evitar el doblaje automático. También puedes recuperar el título que eligió el canal.</p></div><div class="crop"><img src="panel-es.webp" alt="Títulos originales y audio original activados"></div></article>
+ <article><div><h3>Guarda un fotograma.</h3><p>Pulsa la cámara del reproductor para copiar la imagen. Con Mayús y un clic puedes guardarla como PNG.</p></div><div class="crop"><img src="panel-es.webp" alt="Captura de fotograma activada en el panel de Tamiz"></div></article>
+</section>
+<section class="install">
+ <h2>Cómo instalar<br><em>Tamiz.</em></h2>
+ <ol>
+  <li>Descarga el ZIP y extrae su contenido en una carpeta que vayas a conservar.</li>
+  <li>Abre <code>chrome://extensions</code> o <code>edge://extensions</code> y activa el modo de desarrollador.</li>
+  <li>Elige «Cargar descomprimida», selecciona la carpeta que contiene <code>manifest.json</code> y vuelve a cargar YouTube.</li>
+ </ol>
+</section>
+<section class="faq"><h2>Preguntas frecuentes</h2>
+ <details><summary>¿Qué pausa el interruptor general?</summary><p>Solo los filtros de Distracciones. Las herramientas de Tu YouTube siguen activas. El bloqueo de anuncios y la recuperación de miniaturas originales permanecen activos.</p></details>
+ <details><summary>¿Funciona con todos los vídeos?</summary><p>Tamiz actúa en www.youtube.com en Chrome y Edge de escritorio. Necesita que YouTube ofrezca la pista, el título o la miniatura original. Los cambios del sitio pueden afectar a los filtros y al bloqueo de anuncios.</p></details>
+ <details><summary>¿Dónde se guardan mis ajustes?</summary><p>En el almacenamiento sincronizado del navegador y en una copia local en YouTube. Tamiz consulta el título en YouTube y las miniaturas en su servidor de imágenes. No requiere una cuenta de Tamiz.</p></details>
+ <details><summary>¿Cómo actualizo la extensión?</summary><p>Extrae el ZIP nuevo en la misma carpeta, abre la página de extensiones y pulsa el botón de recarga de Tamiz. Después, actualiza las pestañas de YouTube.</p></details>
+ <details><summary>¿Y si ya uso YouTube Plus?</summary><p>Desactiva la versión anterior antes de cargar Tamiz. Así evitas que las dos extensiones modifiquen el mismo reproductor.</p></details>
+</section>
+<footer><a class="cta" href="tamiz.zip" download>Descargar ZIP <span aria-hidden="true">↓</span></a><a href="../proyectos/tamiz/">eyver.my ↗</a></footer>
+</main>
+<script>
+const film = document.querySelector('.film')
+const video = film.querySelector('video')
+film.onclick = () => {
+ if (video.paused) video.play().catch(() => { film.querySelector('span').textContent='Volver a intentar' })
+ else video.pause()
+}
+video.onplay = () => film.setAttribute('aria-label','Pausar el anuncio')
+video.onpause = () => film.setAttribute('aria-label','Reproducir el anuncio de Tamiz')
+const toggle = document.querySelector('[role="switch"]')
+const after = document.getElementById('after')
+toggle.onclick = () => {
+ const on = toggle.getAttribute('aria-checked') !== 'true'
+ toggle.setAttribute('aria-checked', on)
+ after.setAttribute('aria-hidden', !on)
+ after.previousElementSibling.setAttribute('aria-hidden', on)
+}
+after.previousElementSibling.setAttribute('aria-hidden', true)
+</script>
+</body>
+</html>

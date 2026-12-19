@@ -34,6 +34,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Trabajos | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | Trabajos | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Trabajos | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
+| Trabajos | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -82,7 +83,13 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
   <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo: la app" width="445">
 </p>
 
-**[Talvoz](https://talvoz.web.app/)** · Estudio de clonación de voz en español. Graba una muestra autorizada y genera un WAV en la CPU del dispositivo.
+**06 · [Talvoz](https://talvoz.web.app/)** · Estudio de síntesis y doblaje en el navegador. Exporta audio WAV y subtítulos SRT.
+
+**07 · [Tamiz](https://eyver.my/tamiz/)** · Extensión para Chrome y Edge que filtra distracciones en YouTube.
+
+Cada ficha incluye una película de 20 segundos y tres clips.
+
+*Big Buck Bunny* © 2008, [Blender Foundation](https://www.bigbuckbunny.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## Diseño
 

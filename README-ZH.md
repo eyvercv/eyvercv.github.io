@@ -34,6 +34,7 @@
 | 作品 | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | 作品 | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | 作品 | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
+| 作品 | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -82,7 +83,13 @@
   <img src="./assets/work/alvuelo/loop-b.webp" alt="Alvuelo：应用界面" width="445">
 </p>
 
-**[Talvoz](https://talvoz.web.app/)** · 在浏览器中使用经授权的声音样本，通过本机 CPU 合成西班牙语语音并下载 WAV 文件。
+**06 · [Talvoz](https://talvoz.web.app/)** · 在浏览器中合成语音和配音，导出 WAV 音频和 SRT 字幕。
+
+**07 · [Tamiz](https://eyver.my/tamiz/)** · 适用于 Chrome 和 Edge 的扩展，可隐藏 YouTube 上的干扰内容。
+
+每个项目都包含一部 20 秒的短片和三个片段。
+
+*Big Buck Bunny* © 2008, [Blender Foundation](https://www.bigbuckbunny.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## 设计
 
