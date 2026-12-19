@@ -213,16 +213,14 @@
 
 
   .item[data-group="work"] .slider { height: auto; aspect-ratio: 16/9; background: #151218; }
-  .item[data-group="work"] .nav-btns {
-    bottom: 6px; gap: 0; padding: 0 2px; border-radius: 24px;
-    background: rgb(15 15 17 / 66%); backdrop-filter: blur(12px);
-  }
+  /* Como biancacensori.com: ‹ › sueltos abajo al centro; difference los deja oscuros sobre video claro y blancos sobre oscuro */
+  .item[data-group="work"] .nav-btns { bottom: 2px; gap: 0; mix-blend-mode: difference; }
   .item[data-group="work"] .nav-btns button {
-    width: 44px; height: 44px; border-radius: 50%; color: white; background: transparent;
-    font: 26px/1 Arial, sans-serif; padding: 0 0 3px;
+    width: 44px; height: 44px; color: white; background: none;
+    font: 20px/1 Arial, sans-serif;
   }
-  .item[data-group="work"] .nav-btns button:is(:hover,:focus-visible) { opacity: 1; background: #ffffff29; }
-  .item[data-group="work"] .nav-btns button:focus-visible { outline: 2px solid white; outline-offset: -4px; }
+  .item[data-group="work"] .nav-btns button:hover { opacity: .7; }
+  .item[data-group="work"] .nav-btns button:focus-visible { outline: 2px solid white; outline-offset: -8px; }
   .item[data-group="work"] video { cursor: pointer; object-fit: contain; }
   @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
   .slide video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -292,8 +290,16 @@
           <div class="slide"><video src="assets/work/youtube2md/loop-c.mp4" poster="assets/work/youtube2md/loop-c.webp" muted loop playsinline preload="none" aria-label="YouTube2MD: the library in the popup, dark and light, with settings"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>Extensión de Chrome de código abierto.</strong> Convierte publicaciones de YouTube, Instagram, TikTok y Facebook en Markdown limpio con front matter YAML, listo para un RAG local en Ollama, LM Studio, AnythingLLM u Obsidian. También exporta a CSV y Excel, divide las transcripciones en bloques citables, ordena los vídeos por outlier, descarga los medios y crea un índice por autor. Funciona por completo en el navegador, sin servidor, cuenta ni suscripción.</p>
-          <p class="en"><strong>Open source Chrome extension.</strong> Turns posts from YouTube, Instagram, TikTok and Facebook into clean Markdown with YAML front matter, ready for a local RAG in Ollama, LM Studio, AnythingLLM or Obsidian. It also exports to CSV and Excel, splits transcripts into citable blocks, ranks videos by outlier score, downloads media and builds an index per author. It runs entirely in the browser, with no server, account or subscription.</p>
+          <p class="es"><strong>Extensión de Chrome de código abierto.</strong> Convierte publicaciones de YouTube, Instagram, TikTok y Facebook en Markdown limpio con front matter YAML, listo para un RAG local en Ollama, LM Studio, AnythingLLM u Obsidian.</p>
+          <p class="es">Nació de un problema concreto: lo que se aprende en vídeo se pierde si no se escribe, y copiarlo a mano no escala. Con un clic, el vídeo abierto se convierte en una nota con título, autor, fecha, enlace y la transcripción dividida en bloques citables, para que un modelo local pueda responder señalando de dónde sale cada idea.</p>
+          <p class="es">Con un canal o un perfil completo, la extensión recorre sus publicaciones, las ordena por outlier para encontrar las que rinden por encima de lo normal en esa cuenta y exporta la selección a Markdown, CSV o Excel. También descarga los medios y crea un índice por autor que enlaza todas sus notas.</p>
+          <p class="es">La biblioteca vive en el propio popup, en claro y en oscuro, guardada en IndexedDB, y los archivos se escriben en la carpeta que elijas con la API File System Access.</p>
+          <p class="es">Todo ocurre en el navegador: sin servidor, cuenta ni suscripción, y nada sale del equipo. La marca Almohadilla, el panel y la película del producto son propios.</p>
+          <p class="en"><strong>Open source Chrome extension.</strong> Turns posts from YouTube, Instagram, TikTok and Facebook into clean Markdown with YAML front matter, ready for a local RAG in Ollama, LM Studio, AnythingLLM or Obsidian.</p>
+          <p class="en">It started with a real problem: what you learn from video is lost unless it gets written down, and copying it by hand does not scale. One click turns the open video into a note with title, author, date, link and the transcript split into citable blocks, so a local model can answer and point to where each idea comes from.</p>
+          <p class="en">Given a whole channel or profile, the extension walks through its posts, ranks them by outlier score to surface the ones that perform above that account's normal, and exports the selection to Markdown, CSV or Excel. It also downloads the media and builds an index per author that links every note.</p>
+          <p class="en">The library lives inside the popup, in light and dark, stored in IndexedDB, and files are written to the folder you choose through the File System Access API.</p>
+          <p class="en">Everything happens in the browser: no server, account or subscription, and nothing leaves the computer. The Almohadilla brand, the panel and the product film are made in house.</p>
           <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>IndexedDB</span><span>File System Access</span><span>SheetJS</span></div>
         </div>
         <div class="links">
@@ -317,8 +323,16 @@
           <div class="slide"><video src="assets/work/monad/loop-c.mp4" poster="assets/work/monad/loop-c.webp" muted loop playsinline preload="none" aria-label="Monad: the training block timeline, phase by phase"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>App web instalable para entrenadores de fuerza, sus atletas y las competencias.</strong> El entrenador programa semanas y bloques completos, planifica fases y competencias, revisa en una lista quién necesita atención hoy y cobra por Mercado Pago. El atleta registra cada serie, comida y medida desde el teléfono, incluso sin conexión, y chatea con su entrenador. El día del meet, Monad lleva pesaje, declaraciones, mesa de jueces, pantalla de tarima, overlays para la transmisión y una página pública con avisos de turno. Incluye autorregulación por RPE, registro de comidas con foto o voz (Gemini), rankings y récords por federación, e interfaz en inglés y español.</p>
-          <p class="en"><strong>Installable web app for strength coaches, their athletes and their meets.</strong> The coach programs full weeks and blocks, plans phases and competitions, sees in one list who needs attention today and bills through Mercado Pago. The athlete logs every set, meal and measurement from their phone, even offline, and chats with the coach. On meet day, Monad runs weigh-in, attempt declarations, the judges' table, the platform screen, stream overlays and a public page with turn alerts. It includes RPE autoregulation, food logging from a photo or voice note (Gemini), federation rankings and records, and an interface in English and Spanish.</p>
+          <p class="es"><strong>App web instalable para entrenadores de fuerza, sus atletas y las competencias.</strong> Reúne en un solo lugar la programación, la nutrición, los cobros y el día del meet, que antes vivían repartidos entre hojas de cálculo, chats y transferencias.</p>
+          <p class="es">El entrenador programa semanas y bloques completos, planifica fases y competencias y ve en una lista quién necesita atención hoy. Puede pegar un programa desde Excel, compartir el atleta con otro entrenador, avisar a grupos de difusión y cobrar por Mercado Pago: un pago abre la semana que corresponde.</p>
+          <p class="es">El atleta registra cada serie, comida y medida desde el teléfono, incluso sin conexión, con autorregulación por RPE y una comparación con su sesión anterior. Las comidas se anotan con una foto o una nota de voz que lee Gemini, o desde un catálogo de más de 37.000 productos de tiendas de 19 países de Latinoamérica.</p>
+          <p class="es">El día del meet, Monad lleva pesaje, declaraciones, mesa de jueces, pantalla de tarima, overlays para la transmisión y una página pública con avisos de turno, además de rankings y récords por federación.</p>
+          <p class="es">Está en inglés y español, con avisos según el momento del día, correo propio y una barra de navegación de vidrio.</p>
+          <p class="en"><strong>Installable web app for strength coaches, their athletes and their meets.</strong> It brings programming, nutrition, billing and meet day into one place, where before they were spread across spreadsheets, chats and bank transfers.</p>
+          <p class="en">The coach programs full weeks and blocks, plans phases and competitions and sees in one list who needs attention today. They can paste a program from Excel, share an athlete with another coach, message broadcast groups and bill through Mercado Pago: a payment opens the week it covers.</p>
+          <p class="en">The athlete logs every set, meal and measurement from their phone, even offline, with RPE autoregulation and a comparison against the previous session. Meals are logged from a photo or a voice note read by Gemini, or from a catalog of more than 37,000 store products from 19 Latin American countries.</p>
+          <p class="en">On meet day, Monad runs weigh-in, attempt declarations, the judges' table, the platform screen, stream overlays and a public page with turn alerts, plus federation rankings and records.</p>
+          <p class="en">It works in English and Spanish, with reminders timed to the athlete's day, its own email and a glass navigation bar.</p>
           <div class="chips"><span>JavaScript</span><span>Vite</span><span>PWA</span><span>Firebase</span><span>Firestore</span><span>Cloudflare Workers</span><span>Mercado Pago</span><span>Gemini</span></div>
         </div>
         <div class="links">
@@ -341,8 +355,16 @@
           <div class="slide"><video src="assets/work/grabo/loop-c.mp4" poster="assets/work/grabo/loop-c.webp" muted loop playsinline preload="none" aria-label="Grabo: logo and tagline"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>Extensión de código abierto para Chrome y Edge.</strong> Guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web. Abre un panel lateral que empieza por lo que ocupa la pantalla, elige el mayor tamaño de cada imagen y baja los vídeos de YouTube, Instagram, TikTok, X o Vimeo en hasta 16 trozos a la vez, con un motor local basado en yt-dlp. Nombre, marca, panel, web y vídeo son propios. Sin servidor, cuenta ni analítica.</p>
-          <p class="en"><strong>Open source extension for Chrome and Edge.</strong> One button saves the video, photo or GIF you have open on any website. A side panel starts with what fills the screen, picks the largest size of each image and downloads video from YouTube, Instagram, TikTok, X or Vimeo in up to 16 parts at once, with a local engine built on yt-dlp. Name, brand, panel, website and film made in house. No server, account or analytics.</p>
+          <p class="es"><strong>Extensión de código abierto para Chrome y Edge.</strong> Guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, sin copiar enlaces ni abrir páginas de terceros llenas de anuncios.</p>
+          <p class="es">Un panel lateral empieza por lo que ocupa la pantalla y elige el mayor tamaño de cada imagen. Los vídeos de YouTube, Instagram, TikTok, X o Vimeo se bajan en hasta 16 trozos a la vez con un motor local basado en yt-dlp, que se instala una vez y trabaja en el propio equipo.</p>
+          <p class="es">Sobre cada reel aparecen controles flotantes ajustados a su recuadro. Además de vídeo, Grabo guarda textos, extrae el audio en MP3, exporta los subtítulos de YouTube en TXT o SRT y transcribe en local con Whisper, sin enviar el audio a ningún servicio.</p>
+          <p class="es">Todo lo descargado se ordena por sitio y llega a una Biblioteca con vistas guardadas, selección por lotes, menús por archivo e importación de lo que ya tenías en el disco.</p>
+          <p class="es">Nombre, marca, panel, web y vídeo son propios. Sin servidor, cuenta ni analítica: lo que guardas solo existe en tu equipo.</p>
+          <p class="en"><strong>Open source extension for Chrome and Edge.</strong> One button saves the video, photo or GIF you have open on any website, without copying links or visiting third-party pages full of ads.</p>
+          <p class="en">A side panel starts with what fills the screen and picks the largest size of each image. Videos from YouTube, Instagram, TikTok, X or Vimeo download in up to 16 parts at once through a local engine built on yt-dlp, installed once and running on the computer itself.</p>
+          <p class="en">Floating controls sit on each reel, fitted to its frame. Beyond video, Grabo saves text, extracts audio as MP3, exports YouTube subtitles as TXT or SRT and transcribes locally with Whisper, without sending the audio to any service.</p>
+          <p class="en">Everything downloaded is sorted by site and lands in a Library with saved views, batch selection, per-file menus and import for files already on disk.</p>
+          <p class="en">Name, brand, panel, website and film made in house. No server, account or analytics: what you save exists only on your computer.</p>
           <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>Side Panel API</span><span>yt-dlp</span><span>Playwright</span></div>
         </div>
         <div class="links">
@@ -366,8 +388,16 @@
           <div class="slide"><video src="assets/work/pasa/loop-c.mp4?v=2.0.0" poster="assets/work/pasa/loop-c.webp?v=2.0.0" muted loop playsinline preload="none" aria-label="Pasa: who still owes, charged from the dashboard"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>Control de acceso facial para el torniquete de un gimnasio.</strong> Un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, sin GPU. El panel web gestiona socios, pagos con recibo, planes, sedes de una cadena y personal con clave por sede. La biometría nunca sale del PC: vectores y fotos se quedan en la base local. Lema: «Mira y pasa». Antes se llamaba Rostra Pro.</p>
-          <p class="en"><strong>Face access control for a gym's turnstile.</strong> A PC with a webcam recognizes each member, rejects photos and screens and opens only when their plan is paid, no GPU needed. The web dashboard manages members, payments with receipts, plans, locations of a chain and staff with a password per location. Biometrics never leave the PC: vectors and photos stay in the local database. Tagline: "Look and walk in." Formerly Rostra Pro.</p>
+          <p class="es"><strong>Control de acceso facial para el torniquete de un gimnasio.</strong> El socio mira a la cámara y pasa: no hay tarjetas que se pierden ni huellas que fallan con las manos sudadas. Lema: «Mira y pasa».</p>
+          <p class="es">Un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, sin GPU. La biometría nunca sale de ese equipo: vectores y fotos se quedan en la base local.</p>
+          <p class="es">El panel web gestiona socios, pagos con recibo, planes, sedes de una cadena y personal. Cada club tiene su propio enlace con invitaciones de un solo uso, y el personal entra con un PIN por sede o con su rostro, comparado en el navegador con el mismo modelo que usa el PC.</p>
+          <p class="es">Los clientes se registran desde un portal propio: crean su cuenta, pasan una prueba de persona real en el navegador, eligen su plan y avisan el pago. Al pagar reciben el recibo por correo, y el sistema les recuerda cuándo vence su plan.</p>
+          <p class="es">La marca, con el símbolo Aspa de tres brazos en amarillo, el panel y la película del producto son propios. Antes se llamaba Rostra Pro.</p>
+          <p class="en"><strong>Face access control for a gym's turnstile.</strong> Members look at the camera and walk in: no cards to lose and no fingerprints that fail with sweaty hands. Tagline: "Look and walk in."</p>
+          <p class="en">A PC with a webcam recognizes each member, rejects photos and screens and opens only when their plan is paid, no GPU needed. Biometrics never leave that computer: vectors and photos stay in the local database.</p>
+          <p class="en">The web dashboard manages members, payments with receipts, plans, locations of a chain and staff. Each club gets its own link with single-use invitations, and staff sign in with a PIN per location or with their face, matched in the browser with the same model the PC uses.</p>
+          <p class="en">Customers sign up through their own portal: they create an account, pass a liveness check in the browser, pick a plan and report their payment. They receive the receipt by email when they pay, and the system reminds them when their plan is about to expire.</p>
+          <p class="en">The brand, with its three-armed yellow Aspa symbol, the dashboard and the product film are made in house. Formerly Rostra Pro.</p>
           <div class="chips"><span>Python</span><span>OpenCV</span><span>ONNX Runtime</span><span>SQLite</span><span>JavaScript</span><span>Firebase</span><span>Firestore</span></div>
         </div>
         <div class="links">
@@ -390,8 +420,16 @@
           <div class="slide"><video src="assets/work/alvuelo/loop-c.mp4?v=120" poster="assets/work/alvuelo/loop-c.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo · Gratis para Windows"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>App de dictado por voz para Windows, en Rust y de código abierto.</strong> Pulsas una tecla, hablas y el texto aparece donde tengas el cursor. Con Nemotron Streaming ves las palabras mientras hablas. Al soltar la tecla se pega el texto final. La voz se procesa en el equipo, sin servidor ni cuenta. Tiene interfaz, tarjeta de dictado e instalador animado propios, 78 modelos de voz para elegir, historial y 29 idiomas.</p>
-          <p class="en"><strong>Open source voice dictation app for Windows, built in Rust.</strong> Press a key, speak, and the text lands wherever your cursor is. With Nemotron Streaming, you see words as you speak. Release the key to paste the final text. Your voice is processed on the computer, with no server or account. It has its own interface, dictation card and animated installer, 78 speech models to choose from, history and 29 languages.</p>
+          <p class="es"><strong>App de dictado por voz para Windows, en Rust y de código abierto.</strong> Pulsas una tecla, hablas y el texto aparece donde tengas el cursor: en un correo, un chat, un documento o el editor de código.</p>
+          <p class="es">Con Nemotron Streaming ves las palabras mientras hablas, en una tarjeta flotante que muestra el texto provisional. Al soltar la tecla se pega el texto final, en menos de un tercio de segundo en un portátil con un i5 y sin tarjeta gráfica.</p>
+          <p class="es">La voz se procesa en el equipo, sin servidor ni cuenta, y nada se graba fuera de él. Hay 78 modelos de voz para elegir según la velocidad y la precisión que necesites, 29 idiomas y un historial con lo dictado. Para audios largos, Parakeet Ultra muestra un avance y procesa la grabación completa al final.</p>
+          <p class="es">La interfaz está hecha con egui, la tarjeta de dictado con Direct2D y el reconocimiento con ggml y Vulkan. El instalador es animado y la app se actualiza sola desde la última versión publicada.</p>
+          <p class="es">La marca, unas comillas con forma de alas en rojo, la web y el anuncio son propios.</p>
+          <p class="en"><strong>Open source voice dictation app for Windows, built in Rust.</strong> Press a key, speak, and the text lands wherever your cursor is: an email, a chat, a document or a code editor.</p>
+          <p class="en">With Nemotron Streaming, you see words as you speak, on a floating card that shows the provisional text. Release the key and the final text is pasted in under a third of a second, on an i5 laptop with no graphics card.</p>
+          <p class="en">Your voice is processed on the computer, with no server or account, and nothing is recorded anywhere else. There are 78 speech models to choose from depending on the speed and accuracy you need, 29 languages and a history of what you dictated. For long audio, Parakeet Ultra shows a preview and processes the full recording at the end.</p>
+          <p class="en">The interface is built with egui, the dictation card with Direct2D and recognition with ggml and Vulkan. The installer is animated and the app updates itself from the latest release.</p>
+          <p class="en">The brand, quotation marks shaped like wings in red, the website and the ad are made in house.</p>
           <div class="chips"><span>Rust</span><span>egui</span><span>Direct2D</span><span>Tauri</span><span>ggml</span><span>Vulkan</span><span>Windows</span></div>
         </div>
         <div class="links">
@@ -415,8 +453,16 @@
           <div class="slide"><video src="assets/work/talvoz/loop-c.mp4" poster="assets/work/talvoz/loop-c.webp" muted loop playsinline preload="none" aria-label="Talvoz · Grabación de voz"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>Una frase distinta, con tu propia voz.</strong> Graba unos segundos o sube una muestra autorizada. Corrige el guion o dobla un vídeo y descarga el WAV con sus subtítulos SRT. La síntesis se ejecuta en la CPU del dispositivo. Tú eliges qué tomas guardar en tu cuenta.</p>
-          <p class="en"><strong>Change a line and keep your voice.</strong> Record a few seconds or upload an authorized sample. Edit the script or dub a video and download the WAV and SRT subtitles. Speech synthesis runs on your CPU. You choose which takes to save to your account.</p>
+          <p class="es"><strong>Una frase distinta, con tu propia voz.</strong> Talvoz corrige una locución sin volver a grabarla: cambias el texto y la frase nueva suena como tú.</p>
+          <p class="es">Graba unos segundos o sube una muestra autorizada. El estudio tiene dos carriles, Guion y Tu voz, y cabe en una sola pantalla. Acepta textos de hasta 100.000 caracteres y permite descargar lo generado aunque el resto siga en proceso.</p>
+          <p class="es">Para doblar un vídeo, cargas sus subtítulos SRT o VTT y cada línea se coloca en su segundo. El resultado se descarga en WAV junto con sus subtítulos SRT. Además del español, habla inglés, portugués, alemán e italiano.</p>
+          <p class="es">La síntesis se ejecuta en la CPU del dispositivo, con ONNX y WebAssembly, sin enviar la voz a un servidor para generarla. Puedes entrar con Google y elegir qué tomas guardar en tu historial privado, o usarla como invitado y conservarlas solo en el navegador.</p>
+          <p class="es">Solo trabaja con voces propias o autorizadas. La marca Sílabas, la interfaz y la película en tres idiomas son propias.</p>
+          <p class="en"><strong>Change a line and keep your voice.</strong> Talvoz fixes a voiceover without recording it again: you change the text and the new line sounds like you.</p>
+          <p class="en">Record a few seconds or upload an authorized sample. The studio has two lanes, Script and Your voice, and fits on a single screen. It takes scripts of up to 100,000 characters and lets you download what is ready while the rest is still rendering.</p>
+          <p class="en">To dub a video, load its SRT or VTT subtitles and each line is placed at its second. The result downloads as WAV with its SRT subtitles. Besides Spanish, it speaks English, Portuguese, German and Italian.</p>
+          <p class="en">Speech synthesis runs on your device's CPU, with ONNX and WebAssembly, without sending your voice to a server to generate it. Sign in with Google and choose which takes to keep in your private history, or use it as a guest and keep them in the browser only.</p>
+          <p class="en">It only works with your own or authorized voices. The Sílabas brand, the interface and the film in three languages are made in house.</p>
           <div class="chips"><span>JavaScript</span><span>Web Audio</span><span>ONNX</span><span>WebAssembly</span><span>Firebase</span></div>
         </div>
         <div class="links">
@@ -440,14 +486,77 @@
           <div class="slide"><video src="assets/work/tamiz/loop-c.mp4" poster="assets/work/tamiz/loop-c.webp" muted loop playsinline preload="none" aria-label="Tamiz · Títulos y audio originales"></video></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>YouTube, sin lo que sobra.</strong> Tamiz oculta Shorts y permite quitar los comentarios, las recomendaciones y la reproducción automática. Puedes recuperar los títulos y el audio originales o copiar un fotograma sin salir del vídeo. El interruptor general pausa los filtros y conserva tus herramientas.</p>
-          <p class="en"><strong>YouTube, minus the noise.</strong> Tamiz hides Shorts and lets you turn off comments, recommendations and autoplay. Restore original titles and audio or copy a frame from the player. Pause the filters at any time and keep your tools active.</p>
+          <p class="es"><strong>YouTube, sin lo que sobra.</strong> Tamiz es una extensión para Chrome y Edge que deja YouTube en lo que viniste a ver y quita lo que te distrae.</p>
+          <p class="es">Oculta los Shorts y permite quitar los comentarios, las recomendaciones y la reproducción automática, cada cosa por separado. Un filtro de vídeos relacionados limpia la columna lateral para que no te lleve a otra parte.</p>
+          <p class="es">Cuando YouTube traduce los títulos o dobla el audio de forma automática, Tamiz recupera los títulos y el audio originales. También copia el fotograma exacto del vídeo sin salir del reproductor, útil para notas, diseño o referencias.</p>
+          <p class="es">Reúne las herramientas de YouTube Plus con diez filtros propios en un panel ordenado. El interruptor general pausa todos los filtros de golpe y conserva tus herramientas, para volver a la vista normal cuando la necesites.</p>
+          <p class="es">Funciona por completo en el navegador, sin cuenta ni servidor. La marca, la web y la película del producto, en español e inglés, son propias.</p>
+          <p class="en"><strong>YouTube, minus the noise.</strong> Tamiz is an extension for Chrome and Edge that keeps YouTube on what you came to watch and removes what distracts you.</p>
+          <p class="en">It hides Shorts and lets you turn off comments, recommendations and autoplay, each one separately. A related videos filter cleans up the sidebar so it does not pull you somewhere else.</p>
+          <p class="en">When YouTube auto-translates titles or auto-dubs the audio, Tamiz restores the original titles and audio. It also copies the exact frame of the video without leaving the player, handy for notes, design or references.</p>
+          <p class="en">It brings together the YouTube Plus tools and ten filters of its own in a tidy panel. The main switch pauses every filter at once and keeps your tools active, so you can return to the normal view whenever you need it.</p>
+          <p class="en">It runs entirely in the browser, with no account or server. The brand, the website and the product film, in Spanish and English, are made in house.</p>
           <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>CSS</span><span>Playwright</span></div>
         </div>
         <div class="links">
           <a class="red" href="https://eyver.my/tamiz/" target="_blank" rel="noopener"><span class="es">Ver la web ↗</span><span class="en">Website ↗</span></a>
           <a href="tamiz/tamiz.zip" download><span class="es">Descargar ZIP ↓</span><span class="en">Download ZIP ↓</span></a>
         </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 08 -->
+    <article class="item soon" id="cuadrilla" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-cuadrilla">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 08:</span><span>Cuadrilla</span></span>
+        <span class="tag"><span class="es">(Orquestación multiagente)</span><span class="en">(Multi-agent orchestration)</span></span>
+      </button>
+      <div class="panel" id="p-cuadrilla"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 09 -->
+    <article class="item soon" id="cita" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-cita">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 09:</span><span>Cita</span></span>
+        <span class="tag"><span class="es">(RAG avanzado)</span><span class="en">(Advanced RAG)</span></span>
+      </button>
+      <div class="panel" id="p-cita"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 10 -->
+    <article class="item soon" id="puente" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-puente">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 10:</span><span>Puente</span></span>
+        <span class="tag"><span class="es">(Integración con MCP y APIs)</span><span class="en">(MCP and API integration)</span></span>
+      </button>
+      <div class="panel" id="p-puente"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 11 -->
+    <article class="item soon" id="cauce" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-cauce">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 11:</span><span>Cauce</span></span>
+        <span class="tag"><span class="es">(LLMOps y producción)</span><span class="en">(LLMOps and production)</span></span>
+      </button>
+      <div class="panel" id="p-cauce"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 12 -->
+    <article class="item soon" id="aduana" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-aduana">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 12:</span><span>Aduana</span></span>
+        <span class="tag"><span class="es">(Seguridad y gobernanza de IA)</span><span class="en">(AI security and governance)</span></span>
+      </button>
+      <div class="panel" id="p-aduana"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
       </div></div></div>
     </article>
 
