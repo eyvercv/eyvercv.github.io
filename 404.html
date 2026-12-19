@@ -214,14 +214,15 @@
 
 
   .item[data-group="work"] .slider { height: auto; aspect-ratio: 16/9; background: #151218; }
-  /* Como biancacensori.com: ‹ › sueltos abajo al centro; zona táctil de 44 px y sombra para leerse sobre el video */
+  /* Como biancacensori.com: ‹ › sueltos abajo al centro; blancos sobre video oscuro y negros sobre claro (.on-light, lo pone el JS midiendo el cuadro) */
   .item[data-group="work"] .nav-btns { bottom: 2px; gap: 0; }
   .item[data-group="work"] .nav-btns button {
     width: 44px; height: 44px; color: white; background: none;
-    font: 20px/1 Arial, sans-serif; text-shadow: 0 0 6px rgb(0 0 0 / 70%);
+    font: 20px/1 Arial, sans-serif; transition: color .3s;
   }
+  .item[data-group="work"] .nav-btns.on-light button { color: #1d1d1f; }
   .item[data-group="work"] .nav-btns button:hover { opacity: .7; }
-  .item[data-group="work"] .nav-btns button:focus-visible { outline: 2px solid white; outline-offset: -8px; }
+  .item[data-group="work"] .nav-btns button:focus-visible { outline: 2px solid currentColor; outline-offset: -8px; }
   .item[data-group="work"] video { cursor: pointer; object-fit: contain; }
   @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
   .slide video { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -881,6 +882,8 @@
   }
 
   /* ---------- Carruseles ---------- */
+  const toneCtx = Object.assign(document.createElement('canvas'), { width: 16, height: 4 }).getContext('2d', { willReadFrequently: true });
+  const posters = new Map();
   document.querySelectorAll('.slider').forEach(slider => {
     const track = slider.querySelector('.track');
     if (!track || track.children.length < 2) return;
@@ -905,7 +908,25 @@
       }
       previous = i;
       if (slider.hasAttribute('data-captions')) { certIndex = i; renderCaption(); }
+      tone();
     };
+    // Mide la luz del cuadro detrás de las flechas (franja inferior central) y las pone negras o blancas.
+    const tone = () => {
+      const video = slides[current()]?.querySelector('video');
+      if (!video) return;
+      let src = video, w = video.videoWidth, h = video.videoHeight;
+      if (video.readyState < 2) {
+        src = posters.get(video.poster) || posters.set(video.poster, Object.assign(new Image(), { src: video.poster, onload: tone })).get(video.poster);
+        if (!src.complete || !src.naturalWidth) return;
+        w = src.naturalWidth; h = src.naturalHeight;
+      }
+      toneCtx.drawImage(src, w * .4, h * .82, w * .2, h * .18, 0, 0, 16, 4);
+      const d = toneCtx.getImageData(0, 0, 16, 4).data;
+      let sum = 0;
+      for (let k = 0; k < d.length; k += 4) sum += .2126 * d[k] + .7152 * d[k + 1] + .0722 * d[k + 2];
+      nav.classList.toggle('on-light', sum / (d.length / 4) > 150);
+    };
+    slider.querySelectorAll('video').forEach(v => ['loadeddata', 'seeked', 'timeupdate'].forEach(ev => v.addEventListener(ev, () => v === slides[current()]?.querySelector('video') && tone())));
     nav.children[0].addEventListener('click', () => go(current() - 1));
     nav.children[1].addEventListener('click', () => go(current() + 1));
     if (slider.hasAttribute('data-captions')) track.addEventListener('scroll', update, { passive: true });
