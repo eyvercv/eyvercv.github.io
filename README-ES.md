@@ -28,14 +28,14 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 
 | Grupo | Sección | Ruta |
 | :-- | :-- | :-- |
-| Trabajos | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| Trabajos | 01 · YouTube2MD | [`/proyectos/youtube2md`](https://eyver.my/proyectos/youtube2md) |
 | Trabajos | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | Trabajos | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Trabajos | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | Trabajos | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Trabajos | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Trabajos | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
-| Trabajos | 08 · Plano | [`/plano`](https://eyver.my/plano) |
+| Trabajos | 08 · Plano | [`/proyectos/plano`](https://eyver.my/proyectos/plano) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |

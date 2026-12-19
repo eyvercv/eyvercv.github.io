@@ -28,14 +28,14 @@
 
 | 分组 | 部分 | 路由 |
 | :-- | :-- | :-- |
-| 作品 | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| 作品 | 01 · YouTube2MD | [`/proyectos/youtube2md`](https://eyver.my/proyectos/youtube2md) |
 | 作品 | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | 作品 | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | 作品 | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | 作品 | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | 作品 | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | 作品 | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
-| 作品 | 08 · Plano | [`/plano`](https://eyver.my/plano) |
+| 作品 | 08 · Plano | [`/proyectos/plano`](https://eyver.my/proyectos/plano) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |

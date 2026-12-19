@@ -28,14 +28,14 @@ The site is one static page with no build step and no framework. Each section op
 
 | Group | Section | Route |
 | :-- | :-- | :-- |
-| Work | 01 · YouTube2MD | [`/youtube2md`](https://eyver.my/youtube2md) |
+| Work | 01 · YouTube2MD | [`/proyectos/youtube2md`](https://eyver.my/proyectos/youtube2md) |
 | Work | 02 · Monad | [`/monad`](https://eyver.my/monad) |
 | Work | 03 · Grabo | [`/proyectos/grabo/`](https://eyver.my/proyectos/grabo/) |
 | Work | 04 · Pasa | [`/pasa`](https://eyver.my/pasa) |
 | Work | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Work | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Work | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
-| Work | 08 · Plano | [`/plano`](https://eyver.my/plano) |
+| Work | 08 · Plano | [`/proyectos/plano`](https://eyver.my/proyectos/plano) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
