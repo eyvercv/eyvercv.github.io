@@ -35,6 +35,7 @@
 | 作品 | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | 作品 | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | 作品 | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
+| 作品 | 08 · Plano | [`/plano`](https://eyver.my/plano) |
 | 个人资料 | 01 · 关于我 | [`/about`](https://eyver.my/about) |
 | 个人资料 | 02 · 经历 | [`/experience`](https://eyver.my/experience) |
 | 个人资料 | 03 · 教育 | [`/education`](https://eyver.my/education) |
@@ -86,6 +87,8 @@
 **06 · [Talvoz](https://talvoz.web.app/)** · 在浏览器中合成语音和配音，导出 WAV 音频和 SRT 字幕。
 
 **07 · [Tamiz](https://eyver.my/tamiz/)** · 适用于 Chrome 和 Edge 的扩展，可隐藏 YouTube 上的干扰内容。
+
+**08 · [Plano](https://eyver.my/plano)** · 收录 35 种视频剪辑风格的目录，带预览、按类型和情绪筛选，并为视频技能提供选择器。私有仓库。
 
 每个项目都包含一部 20 秒的短片和三个片段。
 

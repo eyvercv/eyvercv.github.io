@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EYVER GÓMEZ</title>
+<meta name="description" content="eyvercv, design-driven software engineer. Frontend, automation and data, from Santa Rosa de Osos, Colombia, for clients worldwide.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="EYVER GÓMEZ">
+<meta property="og:description" content="Design-driven software engineer. Frontend, automation and data.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eyver.my/">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,800&family=Chivo+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #2e2e30;
+    --logo: #1d1d1f;
+    --accent: #ff2400;
+    --muted: #8a8a8e;
+    --panel: #f5f5f5;
+    --line: #e6e6e6;
+    --bg: #ffffff;
+    --mono: "Chivo Mono", "ABC Monument Grotesk Mono", ui-monospace, monospace;
+    --display: "Archivo", "Arial Narrow", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 12px/1.5 var(--mono);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--accent); color: #fff; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  :focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+
+  /* Idioma: cada texto existe en ES y EN */
+  html[lang="es"] .en, html[lang="en"] .es { display: none !important; }
+
+  /* ---------- Cabecera ---------- */
+  .header { padding: 20px 20px 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .logo {
+    display: block;
+    font-family: var(--display);
+    font-stretch: 62%;
+    font-variation-settings: "wdth" 62;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: .82;
+    letter-spacing: -.035em;
+    color: var(--logo);
+    text-transform: uppercase;
+    padding-top: 4px;
+  }
+  .meta { display: flex; gap: 18px; align-items: center; text-transform: uppercase; padding-top: 6px; }
+  .meta .clock { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .lang button { padding: 2px 0; }
+  .lang button + button { margin-left: 8px; }
+  .lang button[aria-pressed="true"] { font-weight: 700; }
+  .lang button[aria-pressed="false"] { color: var(--muted); }
+
+  .nav { display: flex; flex-wrap: wrap; gap: 6px 25px; padding: 30px 20px 0; text-transform: uppercase; }
+  .nav a { transition: opacity .2s; }
+  .nav a:hover { opacity: .55; }
+  .nav a.is-active { font-weight: 700; }
+
+  /* ---------- Filas desplegables ---------- */
+  main { flex: 1; }
+  /* Cubo giratorio */
+  .cube-scene { display: flex; justify-content: center; padding: 44px 0 0; perspective: 700px; }
+  .cube { cursor: grab; touch-action: none; user-select: none; }
+  .cube.arrastrando { cursor: grabbing; }
+  .cube { position: relative; --s: 84px; width: var(--s); height: var(--s); transform-style: preserve-3d; animation: spin 14s linear infinite; }
+  .cube i { position: absolute; inset: 0; border: 1px solid rgba(0, 0, 0, .25); backface-visibility: hidden; }
+  .cube i:nth-child(1) { background: #ff2400; }
+  .cube i:nth-child(2) { background: #c91c00; }
+  .cube i:nth-child(3) { background: #e62000; }
+  .cube i:nth-child(4) { background: #a81700; }
+  .cube i:nth-child(5) { background: #ff5a3c; }
+  .cube i:nth-child(6) { background: #8a1200; }
+  .cube i:nth-child(1) { transform: translateZ(calc(var(--s) / 2)); }
+  .cube i:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+  .cube i:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+  .cube i:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+  .cube i:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
+  .cube i:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+  @keyframes spin { from { transform: rotateX(-24deg) rotateY(0deg); } to { transform: rotateX(-24deg) rotateY(360deg); } }
+  @media (max-width: 600px) { .cube-scene { padding-top: 32px; } .cube { --s: 64px; } }
+
+  .collapses { max-width: 620px; margin: 0 auto; padding: 38px 20px 24px; }
+  .item { scroll-margin-top: 24px; }
+  .row {
+    width: 100%;
+    display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+    padding: 12px 0 20px;
+    font-weight: 700; text-transform: uppercase; text-align: left; line-height: 1.15;
+  }
+  .row .title { display: flex; gap: 4px; flex-wrap: wrap; }
+  .row .tag { text-align: right; flex: 1; min-width: 0; }
+  .row .title, .row .tag { transition: color .2s; }
+  .row:hover .title, .row[aria-expanded="true"] .title { color: var(--accent); }
+
+  .panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s cubic-bezier(.65,0,.35,1); }
+  .panel > .inner { overflow: hidden; min-height: 0; }
+  .item.open .panel { grid-template-rows: 1fr; }
+  .body { padding: 0 0 36px; }
+
+  .text p { margin-bottom: 16px; text-align: justify; hyphens: auto; }
+  .text p:last-child { margin-bottom: 0; }
+  .text strong { font-weight: 700; }
+
+  /* Carrusel (como las series) */
+  .slider { position: relative; height: 300px; background: var(--panel); border-radius: 4px; overflow: hidden; margin-bottom: 14px; }
+  .track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; scroll-behavior: smooth; }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: flex; align-items: center; justify-content: center; }
+  .slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .slide.contain { background: #ececec; }
+  .slide.contain img { object-fit: contain; padding: 18px 18px 44px; cursor: zoom-in; }
+  .nav-btns { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; z-index: 2; }
+  .nav-btns button { width: 30px; height: 30px; font-size: 18px; font-family: Arial, sans-serif; display: flex; align-items: center; justify-content: center; }
+  .nav-btns button:hover { opacity: .6; }
+
+  .ghost {
+    height: 100%; width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px;
+    font-family: var(--display); font-variation-settings: "wdth" 62; font-weight: 800;
+    font-size: clamp(44px, 12vw, 76px); line-height: .85; text-transform: uppercase; letter-spacing: -.03em;
+    color: transparent; -webkit-text-stroke: 1px var(--ink); text-align: center;
+  }
+  .ghost small { font: 700 12px var(--mono); -webkit-text-stroke: 0; color: var(--ink); letter-spacing: 0; }
+
+  /* Datos y listas */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 4px 0 18px; }
+  .stats div { padding: 14px 0; text-transform: uppercase; }
+  .stats div + div { padding-left: 12px; border-left: 1px solid var(--line); }
+  .stats b { display: block; font-family: var(--display); font-variation-settings: "wdth" 62; font-weight: 800; font-size: 44px; line-height: .9; letter-spacing: -.02em; color: var(--logo); margin-bottom: 6px; }
+
+  .list { list-style: none; border-top: 1px solid var(--line); }
+  .list li { padding: 14px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 130px 1fr; gap: 4px 16px; }
+  .list .when { font-weight: 700; text-transform: uppercase; }
+  .list h3 { font-size: 12px; font-weight: 700; text-transform: uppercase; }
+  .list .where { color: var(--muted); text-transform: uppercase; margin-bottom: 6px; }
+  .list p { text-align: justify; }
+  .list.skills li { grid-template-columns: 250px 1fr; }
+  .list p.plain { display: flex; flex-wrap: wrap; gap: 2px 0; text-align: left; }
+  .list p.plain > span + span::before { content: "·"; color: var(--muted); margin: 0 9px; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chips span { border: 1px solid var(--ink); border-radius: 2px; padding: 1px 6px; text-transform: uppercase; font-size: 11px; }
+
+  .links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; text-transform: uppercase; font-weight: 700; }
+  .links a { border-bottom: 1px solid currentColor; padding-bottom: 1px; transition: color .2s; }
+  .links a:hover { color: var(--accent); }
+  .links a.red { color: var(--accent); }
+
+  .cert-caption { display: flex; justify-content: space-between; gap: 16px; text-transform: uppercase; min-height: 18px; }
+  .cert-caption b { font-weight: 700; }
+  .cert-caption span { color: var(--muted); text-align: right; }
+
+  /* Formulario */
+  form { margin-top: 22px; display: grid; border-top: 1px solid var(--ink); }
+  form label { display: block; border-bottom: 1px solid var(--line); }
+  form label span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  form input, form textarea {
+    width: 100%; border: 0; background: none; color: var(--ink); font: 700 12px var(--mono);
+    text-transform: uppercase; padding: 14px 0; resize: vertical; outline: none;
+  }
+  form textarea { min-height: 110px; text-transform: none; font-weight: 400; }
+  form input::placeholder, form textarea::placeholder { color: var(--muted); text-transform: uppercase; font-weight: 700; }
+  form button {
+    margin-top: 16px; justify-self: start; background: var(--ink); color: #fff; font-weight: 700;
+    text-transform: uppercase; padding: 11px 18px; border-radius: 2px; transition: background .2s;
+  }
+  form button:hover { background: var(--accent); }
+
+
+  .footer { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 56px; padding: 26px 20px 24px; }
+  .footer a { font-size: 8px; font-weight: 700; line-height: 8px; letter-spacing: .02em; text-transform: uppercase; transition: color .2s; }
+  .footer a:hover { color: var(--accent); }
+
+  /* Visor de certificados */
+  dialog { border: 0; padding: 0; background: transparent; max-width: 92vw; max-height: 90vh; margin: auto; }
+  dialog::backdrop { background: rgba(255,255,255,.94); }
+  dialog img { max-width: 92vw; max-height: 82vh; display: block; box-shadow: 0 20px 60px rgba(0,0,0,.15); }
+  dialog .close { display: block; margin: 0 0 10px auto; font-weight: 700; text-transform: uppercase; }
+
+  /* Visor del CV dentro de la página */
+  dialog.cv { width: 100%; height: 100%; max-width: none; max-height: none; background: var(--panel); overflow-y: auto; overscroll-behavior: contain; }
+  dialog.cv[open] { animation: cv-in .35s ease both; }
+  .cv-bar { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px; padding: 18px 20px; background: var(--bg); border-bottom: 1px solid var(--line); text-transform: uppercase; }
+  .cv-bar b { font: 800 26px/1 var(--display); font-stretch: 70%; color: var(--logo); }
+  .cv-bar > span { display: flex; gap: 24px; align-items: center; font-weight: 700; }
+  .cv-bar a { color: #fff; background: var(--accent); padding: 9px 16px; transition: background .2s; }
+  .cv-bar a:hover { background: var(--ink); }
+  .cv-bar .close { margin: 0; }
+  .cv-pages { width: min(820px, 100% - 32px); margin: 40px auto 24px; }
+  .cv-pages figure { margin-bottom: 40px; }
+  .cv-pages img { display: block; width: 100%; max-width: none; max-height: none; height: auto; aspect-ratio: 612 / 792; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 30px 70px -20px rgba(0,0,0,.22); }
+  .cv-pages figcaption { margin-top: 14px; text-align: center; font-size: 9px; font-weight: 700; letter-spacing: .14em; color: var(--muted); }
+  @keyframes cv-in { from { opacity: 0; transform: translateY(12px); } }
+  @media (prefers-reduced-motion: reduce) { dialog.cv[open] { animation: none; } }
+
+
+  .item[data-group="work"] .slider { height: auto; aspect-ratio: 16/9; background: #151218; }
+  /* Como biancacensori.com: ‹ › sueltos abajo al centro; blancos sobre video oscuro y negros sobre claro (.on-light, lo pone el JS midiendo el cuadro) */
+  .item[data-group="work"] .nav-btns { bottom: 2px; gap: 0; }
+  .item[data-group="work"] .nav-btns button {
+    width: 44px; height: 44px; color: white; background: none;
+    font: 20px/1 Arial, sans-serif; transition: color .3s;
+  }
+  .item[data-group="work"] .nav-btns.on-light button { color: #1d1d1f; }
+  .item[data-group="work"] .nav-btns button:hover { opacity: .7; }
+  .item[data-group="work"] .nav-btns button:focus-visible { outline: 2px solid currentColor; outline-offset: -8px; }
+  .item[data-group="work"] video { cursor: pointer; object-fit: contain; }
+  @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
+  .slide video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .form-status { margin-top: 12px; text-transform: uppercase; font-weight: 700; min-height: 18px; }
+  .form-status.ok { color: var(--ink); }
+  .form-status.err { color: var(--accent); }
+  form button[disabled] { opacity: .5; cursor: progress; }
+
+  @media (max-width: 768px) {
+    .slider { height: 232px; }
+    .logo { font-size: 34px; }
+    .meta .clock { display: none; }
+    .nav { gap: 6px 20px; }
+    .list li { grid-template-columns: 1fr; }
+    .list.skills li { grid-template-columns: 1fr; }
+    .stats b { font-size: 36px; }
+    .text p, .list p { text-align: left; }
+  }
+  @media (max-width: 420px) {
+    .row { flex-direction: column; gap: 6px; }
+    .row .tag { text-align: left; color: var(--muted); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .cube { animation: spin 14s linear infinite !important; } /* el cubo gira siempre, también con movimiento reducido */
+  }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <a class="logo" href="/" aria-label="Eyver Gómez">Eyver Gómez</a>
+  <div class="meta">
+    <span class="clock" id="clock">SANTA ROSA DE OSOS --:--</span>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Principal">
+  <a href="/youtube2md" data-group="work"><span class="es">Trabajos</span><span class="en">Work</span></a>
+  <a href="/about" data-group="profile"><span class="es">Perfil</span><span class="en">Profile</span></a>
+  <a href="/certificates" data-group="archive"><span class="es">Archivo</span><span class="en">Archive</span></a>
+  <a href="/contact" data-group="contact"><span class="es">Contacto</span><span class="en">Contact</span></a>
+</nav>
+
+<main id="main">
+<div class="cube-scene" aria-hidden="true"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <section class="collapses">
+
+
+
+
+    <!-- WORK 01 -->
+    <article class="item" id="youtube2md" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-youtube2md">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 01:</span><span>YouTube2MD</span></span>
+        <span class="tag"><span class="es">(Extensión de Chrome, código abierto)</span><span class="en">(Chrome extension, open source)</span></span>
+      </button>
+      <div class="panel" id="p-youtube2md"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/youtube2md/video.mp4" poster="assets/work/youtube2md/video.webp" muted loop playsinline preload="none" aria-label="YouTube2MD: product film, from a channel to clean Markdown notes"></video></div>
+          <div class="slide"><video src="assets/work/youtube2md/loop-a.mp4" poster="assets/work/youtube2md/loop-a.webp" muted loop playsinline preload="none" aria-label="YouTube2MD: one click exports the open video to a clean Markdown note"></video></div>
+          <div class="slide"><video src="assets/work/youtube2md/loop-b.mp4" poster="assets/work/youtube2md/loop-b.webp" muted loop playsinline preload="none" aria-label="YouTube2MD: from YouTube, Instagram, TikTok and Facebook to Markdown, CSV or Excel"></video></div>
+          <div class="slide"><video src="assets/work/youtube2md/loop-c.mp4" poster="assets/work/youtube2md/loop-c.webp" muted loop playsinline preload="none" aria-label="YouTube2MD: the library in the popup, dark and light, with settings"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>Extensión de Chrome de código abierto.</strong> Convierte publicaciones de YouTube, Instagram, TikTok y Facebook en Markdown limpio con front matter YAML, listo para un RAG local en Ollama, LM Studio, AnythingLLM u Obsidian.</p>
+          <p class="es">Nació de un problema concreto: lo que se aprende en vídeo se pierde si no se escribe, y copiarlo a mano no escala. Con un clic, el vídeo abierto se convierte en una nota con título, autor, fecha, enlace y la transcripción dividida en bloques citables, para que un modelo local pueda responder señalando de dónde sale cada idea.</p>
+          <p class="es">Con un canal o un perfil completo, la extensión recorre sus publicaciones, las ordena por outlier para encontrar las que rinden por encima de lo normal en esa cuenta y exporta la selección a Markdown, CSV o Excel. También descarga los medios y crea un índice por autor que enlaza todas sus notas.</p>
+          <p class="es">La biblioteca vive en el propio popup, en claro y en oscuro, guardada en IndexedDB, y los archivos se escriben en la carpeta que elijas con la API File System Access.</p>
+          <p class="es">Todo ocurre en el navegador: sin servidor, cuenta ni suscripción, y nada sale del equipo. La marca Almohadilla, el panel y la película del producto son propios.</p>
+          <p class="en"><strong>Open source Chrome extension.</strong> Turns posts from YouTube, Instagram, TikTok and Facebook into clean Markdown with YAML front matter, ready for a local RAG in Ollama, LM Studio, AnythingLLM or Obsidian.</p>
+          <p class="en">It started with a real problem: what you learn from video is lost unless it gets written down, and copying it by hand does not scale. One click turns the open video into a note with title, author, date, link and the transcript split into citable blocks, so a local model can answer and point to where each idea comes from.</p>
+          <p class="en">Given a whole channel or profile, the extension walks through its posts, ranks them by outlier score to surface the ones that perform above that account's normal, and exports the selection to Markdown, CSV or Excel. It also downloads the media and builds an index per author that links every note.</p>
+          <p class="en">The library lives inside the popup, in light and dark, stored in IndexedDB, and files are written to the folder you choose through the File System Access API.</p>
+          <p class="en">Everything happens in the browser: no server, account or subscription, and nothing leaves the computer. The Almohadilla brand, the panel and the product film are made in house.</p>
+          <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>IndexedDB</span><span>File System Access</span><span>SheetJS</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://github.com/eyvercv/YouTube2MD/releases/latest" target="_blank" rel="noopener"><span class="es">Descargar ↗</span><span class="en">Download ↗</span></a>
+          <a href="https://github.com/eyvercv/YouTube2MD" target="_blank" rel="noopener"><span class="es">Ver el código ↗</span><span class="en">View the code ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 02 -->
+    <article class="item" id="monad" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-monad">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 02:</span><span>Monad</span></span>
+        <span class="tag"><span class="es">(PWA de coaching de fuerza)</span><span class="en">(Strength coaching PWA)</span></span>
+      </button>
+      <div class="panel" id="p-monad"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/monad/anuncio.mp4" poster="assets/work/monad/anuncio.webp" muted loop playsinline preload="none" aria-label="Monad: product film, from programming the block to the athlete app"></video></div>
+          <div class="slide"><video src="assets/work/monad/loop-a.mp4" poster="assets/work/monad/loop-a.webp" muted loop playsinline preload="none" aria-label="Monad: the coach publishes a training week"></video></div>
+          <div class="slide"><video src="assets/work/monad/loop-b.mp4" poster="assets/work/monad/loop-b.webp" muted loop playsinline preload="none" aria-label="Monad: the athlete app on three iPhones"></video></div>
+          <div class="slide"><video src="assets/work/monad/loop-c.mp4" poster="assets/work/monad/loop-c.webp" muted loop playsinline preload="none" aria-label="Monad: the training block timeline, phase by phase"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>App web instalable para entrenadores de fuerza, sus atletas y las competencias.</strong> Reúne en un solo lugar la programación, la nutrición, los cobros y el día del meet, que antes vivían repartidos entre hojas de cálculo, chats y transferencias.</p>
+          <p class="es">El entrenador programa semanas y bloques completos, planifica fases y competencias y ve en una lista quién necesita atención hoy. Puede pegar un programa desde Excel, compartir el atleta con otro entrenador, avisar a grupos de difusión y cobrar por Mercado Pago: un pago abre la semana que corresponde.</p>
+          <p class="es">El atleta registra cada serie, comida y medida desde el teléfono, incluso sin conexión, con autorregulación por RPE y una comparación con su sesión anterior. Las comidas se anotan con una foto o una nota de voz que lee Gemini, o desde un catálogo de más de 37.000 productos de tiendas de 19 países de Latinoamérica.</p>
+          <p class="es">El día del meet, Monad lleva pesaje, declaraciones, mesa de jueces, pantalla de tarima, overlays para la transmisión y una página pública con avisos de turno, además de rankings y récords por federación.</p>
+          <p class="es">Está en inglés y español, con avisos según el momento del día, correo propio y una barra de navegación de vidrio.</p>
+          <p class="en"><strong>Installable web app for strength coaches, their athletes and their meets.</strong> It brings programming, nutrition, billing and meet day into one place, where before they were spread across spreadsheets, chats and bank transfers.</p>
+          <p class="en">The coach programs full weeks and blocks, plans phases and competitions and sees in one list who needs attention today. They can paste a program from Excel, share an athlete with another coach, message broadcast groups and bill through Mercado Pago: a payment opens the week it covers.</p>
+          <p class="en">The athlete logs every set, meal and measurement from their phone, even offline, with RPE autoregulation and a comparison against the previous session. Meals are logged from a photo or a voice note read by Gemini, or from a catalog of more than 37,000 store products from 19 Latin American countries.</p>
+          <p class="en">On meet day, Monad runs weigh-in, attempt declarations, the judges' table, the platform screen, stream overlays and a public page with turn alerts, plus federation rankings and records.</p>
+          <p class="en">It works in English and Spanish, with reminders timed to the athlete's day, its own email and a glass navigation bar.</p>
+          <div class="chips"><span>JavaScript</span><span>Vite</span><span>PWA</span><span>Firebase</span><span>Firestore</span><span>Cloudflare Workers</span><span>Mercado Pago</span><span>Gemini</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://monad.lat" target="_blank" rel="noopener"><span class="es">Abrir Monad ↗</span><span class="en">Open Monad ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 03 -->
+    <article class="item" id="grabo" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-grabo">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 03:</span><span>Grabo</span></span>
+        <span class="tag"><span class="es">(Extensión de Chrome, código abierto)</span><span class="en">(Chrome extension, open source)</span></span>
+      </button>
+      <div class="panel" id="p-grabo"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/grabo/video.mp4" poster="assets/work/grabo/video.webp" muted loop playsinline preload="none" aria-label="Grabo: product film, from an open video to your disk"></video></div>
+          <div class="slide"><video src="assets/work/grabo/loop-a.mp4" poster="assets/work/grabo/loop-a.webp" muted loop playsinline preload="none" aria-label="Grabo: the side panel records the open video"></video></div>
+          <div class="slide"><video src="assets/work/grabo/loop-b.mp4" poster="assets/work/grabo/loop-b.webp" muted loop playsinline preload="none" aria-label="Grabo: what you see, on your disk"></video></div>
+          <div class="slide"><video src="assets/work/grabo/loop-c.mp4" poster="assets/work/grabo/loop-c.webp" muted loop playsinline preload="none" aria-label="Grabo: logo and tagline"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>Extensión de código abierto para Chrome y Edge.</strong> Guarda con un botón el vídeo, la foto o el GIF que tienes abierto en cualquier web, sin copiar enlaces ni abrir páginas de terceros llenas de anuncios.</p>
+          <p class="es">Un panel lateral empieza por lo que ocupa la pantalla y elige el mayor tamaño de cada imagen. Los vídeos de YouTube, Instagram, TikTok, X o Vimeo se bajan en hasta 16 trozos a la vez con un motor local basado en yt-dlp, que se instala una vez y trabaja en el propio equipo.</p>
+          <p class="es">Sobre cada reel aparecen controles flotantes ajustados a su recuadro. Además de vídeo, Grabo guarda textos, extrae el audio en MP3, exporta los subtítulos de YouTube en TXT o SRT y transcribe en local con Whisper, sin enviar el audio a ningún servicio.</p>
+          <p class="es">Todo lo descargado se ordena por sitio y llega a una Biblioteca con vistas guardadas, selección por lotes, menús por archivo e importación de lo que ya tenías en el disco.</p>
+          <p class="es">Nombre, marca, panel, web y vídeo son propios. Sin servidor, cuenta ni analítica: lo que guardas solo existe en tu equipo.</p>
+          <p class="en"><strong>Open source extension for Chrome and Edge.</strong> One button saves the video, photo or GIF you have open on any website, without copying links or visiting third-party pages full of ads.</p>
+          <p class="en">A side panel starts with what fills the screen and picks the largest size of each image. Videos from YouTube, Instagram, TikTok, X or Vimeo download in up to 16 parts at once through a local engine built on yt-dlp, installed once and running on the computer itself.</p>
+          <p class="en">Floating controls sit on each reel, fitted to its frame. Beyond video, Grabo saves text, extracts audio as MP3, exports YouTube subtitles as TXT or SRT and transcribes locally with Whisper, without sending the audio to any service.</p>
+          <p class="en">Everything downloaded is sorted by site and lands in a Library with saved views, batch selection, per-file menus and import for files already on disk.</p>
+          <p class="en">Name, brand, panel, website and film made in house. No server, account or analytics: what you save exists only on your computer.</p>
+          <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>Side Panel API</span><span>yt-dlp</span><span>Playwright</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://eyver.my/grabo/" target="_blank" rel="noopener"><span class="es">Ver la web y descargar ↗</span><span class="en">Website and download ↗</span></a>
+          <a href="https://github.com/eyvercv/grabo" target="_blank" rel="noopener"><span class="es">Ver el código ↗</span><span class="en">View the code ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 04 -->
+    <article class="item" id="pasa" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-pasa">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 04:</span><span>Pasa</span></span>
+        <span class="tag"><span class="es">(App web + PC, control de acceso facial)</span><span class="en">(Web app + PC, face access control)</span></span>
+      </button>
+      <div class="panel" id="p-pasa"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/pasa/video.mp4?v=2.0.0" poster="assets/work/pasa/video.webp?v=2.0.0" muted loop playsinline preload="none" aria-label="Pasa: product film in first person, look and walk in"></video></div>
+          <div class="slide"><video src="assets/work/pasa/loop-a.mp4?v=2.0.0" poster="assets/work/pasa/loop-a.webp?v=2.0.0" muted loop playsinline preload="none" aria-label="Pasa: you look at the turnstile, it checks you are real and paid up, and the arm turns"></video></div>
+          <div class="slide"><video src="assets/work/pasa/loop-b.mp4?v=2.0.0" poster="assets/work/pasa/loop-b.webp?v=2.0.0" muted loop playsinline preload="none" aria-label="Pasa: every entry at the front desk, live"></video></div>
+          <div class="slide"><video src="assets/work/pasa/loop-c.mp4?v=2.0.0" poster="assets/work/pasa/loop-c.webp?v=2.0.0" muted loop playsinline preload="none" aria-label="Pasa: who still owes, charged from the dashboard"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>Control de acceso facial para el torniquete de un gimnasio.</strong> El socio mira a la cámara y pasa: no hay tarjetas que se pierden ni huellas que fallan con las manos sudadas. Lema: «Mira y pasa».</p>
+          <p class="es">Un PC con webcam reconoce a cada socio, descarta fotos y pantallas y abre solo si su plan está pagado, sin GPU. La biometría nunca sale de ese equipo: vectores y fotos se quedan en la base local.</p>
+          <p class="es">El panel web gestiona socios, pagos con recibo, planes, sedes de una cadena y personal. Cada club tiene su propio enlace con invitaciones de un solo uso, y el personal entra con un PIN por sede o con su rostro, comparado en el navegador con el mismo modelo que usa el PC.</p>
+          <p class="es">Los clientes se registran desde un portal propio: crean su cuenta, pasan una prueba de persona real en el navegador, eligen su plan y avisan el pago. Al pagar reciben el recibo por correo, y el sistema les recuerda cuándo vence su plan.</p>
+          <p class="es">La marca, con el símbolo Aspa de tres brazos en amarillo, el panel y la película del producto son propios. Antes se llamaba Rostra Pro.</p>
+          <p class="en"><strong>Face access control for a gym's turnstile.</strong> Members look at the camera and walk in: no cards to lose and no fingerprints that fail with sweaty hands. Tagline: "Look and walk in."</p>
+          <p class="en">A PC with a webcam recognizes each member, rejects photos and screens and opens only when their plan is paid, no GPU needed. Biometrics never leave that computer: vectors and photos stay in the local database.</p>
+          <p class="en">The web dashboard manages members, payments with receipts, plans, locations of a chain and staff. Each club gets its own link with single-use invitations, and staff sign in with a PIN per location or with their face, matched in the browser with the same model the PC uses.</p>
+          <p class="en">Customers sign up through their own portal: they create an account, pass a liveness check in the browser, pick a plan and report their payment. They receive the receipt by email when they pay, and the system reminds them when their plan is about to expire.</p>
+          <p class="en">The brand, with its three-armed yellow Aspa symbol, the dashboard and the product film are made in house. Formerly Rostra Pro.</p>
+          <div class="chips"><span>Python</span><span>OpenCV</span><span>ONNX Runtime</span><span>SQLite</span><span>JavaScript</span><span>Firebase</span><span>Firestore</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://pasa.web.app" target="_blank" rel="noopener"><span class="es">Abrir el panel ↗</span><span class="en">Open the dashboard ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 05 -->
+    <article class="item" id="alvuelo" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-alvuelo">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 05:</span><span>Alvuelo</span></span>
+        <span class="tag"><span class="es">(App de Windows, dictado por voz)</span><span class="en">(Windows app, voice dictation)</span></span>
+      </button>
+      <div class="panel" id="p-alvuelo"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/alvuelo/video.mp4?v=120" poster="assets/work/alvuelo/video.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo · Dictado en vivo para Windows"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/loop-a.mp4?v=120" poster="assets/work/alvuelo/loop-a.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo: the words appear while you speak and land in the message"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/loop-b.mp4?v=120" poster="assets/work/alvuelo/loop-b.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo: history, models and settings in the app"></video></div>
+          <div class="slide"><video src="assets/work/alvuelo/loop-c.mp4?v=120" poster="assets/work/alvuelo/loop-c.webp?v=120" muted loop playsinline preload="none" aria-label="Alvuelo · Gratis para Windows"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>App de dictado por voz para Windows, en Rust y de código abierto.</strong> Pulsas una tecla, hablas y el texto aparece donde tengas el cursor: en un correo, un chat, un documento o el editor de código.</p>
+          <p class="es">Con Nemotron Streaming ves las palabras mientras hablas, en una tarjeta flotante que muestra el texto provisional. Al soltar la tecla se pega el texto final, en menos de un tercio de segundo en un portátil con un i5 y sin tarjeta gráfica.</p>
+          <p class="es">La voz se procesa en el equipo, sin servidor ni cuenta, y nada se graba fuera de él. Hay 78 modelos de voz para elegir según la velocidad y la precisión que necesites, 29 idiomas y un historial con lo dictado. Para audios largos, Parakeet Ultra muestra un avance y procesa la grabación completa al final.</p>
+          <p class="es">La interfaz está hecha con egui, la tarjeta de dictado con Direct2D y el reconocimiento con ggml y Vulkan. El instalador es animado y la app se actualiza sola desde la última versión publicada.</p>
+          <p class="es">La marca, unas comillas con forma de alas en rojo, la web y el anuncio son propios.</p>
+          <p class="en"><strong>Open source voice dictation app for Windows, built in Rust.</strong> Press a key, speak, and the text lands wherever your cursor is: an email, a chat, a document or a code editor.</p>
+          <p class="en">With Nemotron Streaming, you see words as you speak, on a floating card that shows the provisional text. Release the key and the final text is pasted in under a third of a second, on an i5 laptop with no graphics card.</p>
+          <p class="en">Your voice is processed on the computer, with no server or account, and nothing is recorded anywhere else. There are 78 speech models to choose from depending on the speed and accuracy you need, 29 languages and a history of what you dictated. For long audio, Parakeet Ultra shows a preview and processes the full recording at the end.</p>
+          <p class="en">The interface is built with egui, the dictation card with Direct2D and recognition with ggml and Vulkan. The installer is animated and the app updates itself from the latest release.</p>
+          <p class="en">The brand, quotation marks shaped like wings in red, the website and the ad are made in house.</p>
+          <div class="chips"><span>Rust</span><span>egui</span><span>Direct2D</span><span>Tauri</span><span>ggml</span><span>Vulkan</span><span>Windows</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://eyver.my/alvuelo/" target="_blank" rel="noopener"><span class="es">Ver la web y descargar ↗</span><span class="en">Website and download ↗</span></a>
+          <a href="https://github.com/eyvercv/alvuelo" target="_blank" rel="noopener"><span class="es">Ver el código ↗</span><span class="en">View the code ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 06 -->
+    <article class="item" id="talvoz" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-talvoz">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 06:</span><span>Talvoz</span></span>
+        <span class="tag"><span class="es">(Web, clonación de voz)</span><span class="en">(Web, voice cloning)</span></span>
+      </button>
+      <div class="panel" id="p-talvoz"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/talvoz/video.mp4" poster="assets/work/talvoz/video.webp" muted loop playsinline preload="none" aria-label="Talvoz · Tal como suenas"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/loop-a.mp4" poster="assets/work/talvoz/loop-a.webp" muted loop playsinline preload="none" aria-label="Talvoz · De las ocho a las nueve"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/loop-b.mp4" poster="assets/work/talvoz/loop-b.webp" muted loop playsinline preload="none" aria-label="Talvoz · Guion"></video></div>
+          <div class="slide"><video src="assets/work/talvoz/loop-c.mp4" poster="assets/work/talvoz/loop-c.webp" muted loop playsinline preload="none" aria-label="Talvoz · Grabación de voz"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>Una frase distinta, con tu propia voz.</strong> Talvoz corrige una locución sin volver a grabarla: cambias el texto y la frase nueva suena como tú.</p>
+          <p class="es">Graba unos segundos o sube una muestra autorizada. El estudio tiene dos carriles, Guion y Tu voz, y cabe en una sola pantalla. Acepta textos de hasta 100.000 caracteres y permite descargar lo generado aunque el resto siga en proceso.</p>
+          <p class="es">Para doblar un vídeo, cargas sus subtítulos SRT o VTT y cada línea se coloca en su segundo. El resultado se descarga en WAV junto con sus subtítulos SRT. Además del español, habla inglés, portugués, alemán e italiano.</p>
+          <p class="es">La síntesis se ejecuta en la CPU del dispositivo, con ONNX y WebAssembly, sin enviar la voz a un servidor para generarla. Puedes entrar con Google y elegir qué tomas guardar en tu historial privado, o usarla como invitado y conservarlas solo en el navegador.</p>
+          <p class="es">Solo trabaja con voces propias o autorizadas. La marca Sílabas, la interfaz y la película en tres idiomas son propias.</p>
+          <p class="en"><strong>Change a line and keep your voice.</strong> Talvoz fixes a voiceover without recording it again: you change the text and the new line sounds like you.</p>
+          <p class="en">Record a few seconds or upload an authorized sample. The studio has two lanes, Script and Your voice, and fits on a single screen. It takes scripts of up to 100,000 characters and lets you download what is ready while the rest is still rendering.</p>
+          <p class="en">To dub a video, load its SRT or VTT subtitles and each line is placed at its second. The result downloads as WAV with its SRT subtitles. Besides Spanish, it speaks English, Portuguese, German and Italian.</p>
+          <p class="en">Speech synthesis runs on your device's CPU, with ONNX and WebAssembly, without sending your voice to a server to generate it. Sign in with Google and choose which takes to keep in your private history, or use it as a guest and keep them in the browser only.</p>
+          <p class="en">It only works with your own or authorized voices. The Sílabas brand, the interface and the film in three languages are made in house.</p>
+          <div class="chips"><span>JavaScript</span><span>Web Audio</span><span>ONNX</span><span>WebAssembly</span><span>Firebase</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://talvoz.web.app/" target="_blank" rel="noopener"><span class="es">Ver Talvoz ↗</span><span class="en">Visit Talvoz ↗</span></a>
+          <a href="https://talvoz.web.app/estudio" target="_blank" rel="noopener"><span class="es">Abrir estudio ↗</span><span class="en">Open studio ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 07 -->
+    <article class="item" id="tamiz" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-tamiz">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 07:</span><span>Tamiz</span></span>
+        <span class="tag"><span class="es">(Extensión de Chrome)</span><span class="en">(Chrome extension)</span></span>
+      </button>
+      <div class="panel" id="p-tamiz"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/tamiz/video.mp4" poster="assets/work/tamiz/video.webp" muted loop playsinline preload="none" aria-label="Tamiz · YouTube, sin lo que sobra"></video></div>
+          <div class="slide"><video src="assets/work/tamiz/loop-a.mp4" poster="assets/work/tamiz/loop-a.webp" muted loop playsinline preload="none" aria-label="Tamiz · YouTube antes y después"></video></div>
+          <div class="slide"><video src="assets/work/tamiz/loop-b.mp4" poster="assets/work/tamiz/loop-b.webp" muted loop playsinline preload="none" aria-label="Tamiz · Filtro de vídeos relacionados"></video></div>
+          <div class="slide"><video src="assets/work/tamiz/loop-c.mp4" poster="assets/work/tamiz/loop-c.webp" muted loop playsinline preload="none" aria-label="Tamiz · Títulos y audio originales"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>YouTube, sin lo que sobra.</strong> Tamiz es una extensión para Chrome y Edge que deja YouTube en lo que viniste a ver y quita lo que te distrae.</p>
+          <p class="es">Oculta los Shorts y permite quitar los comentarios, las recomendaciones y la reproducción automática, cada cosa por separado. Un filtro de vídeos relacionados limpia la columna lateral para que no te lleve a otra parte.</p>
+          <p class="es">Cuando YouTube traduce los títulos o dobla el audio de forma automática, Tamiz recupera los títulos y el audio originales. También copia el fotograma exacto del vídeo sin salir del reproductor, útil para notas, diseño o referencias.</p>
+          <p class="es">Reúne las herramientas de YouTube Plus con diez filtros propios en un panel ordenado. El interruptor general pausa todos los filtros de golpe y conserva tus herramientas, para volver a la vista normal cuando la necesites.</p>
+          <p class="es">Funciona por completo en el navegador, sin cuenta ni servidor. La marca, la web y la película del producto, en español e inglés, son propias.</p>
+          <p class="en"><strong>YouTube, minus the noise.</strong> Tamiz is an extension for Chrome and Edge that keeps YouTube on what you came to watch and removes what distracts you.</p>
+          <p class="en">It hides Shorts and lets you turn off comments, recommendations and autoplay, each one separately. A related videos filter cleans up the sidebar so it does not pull you somewhere else.</p>
+          <p class="en">When YouTube auto-translates titles or auto-dubs the audio, Tamiz restores the original titles and audio. It also copies the exact frame of the video without leaving the player, handy for notes, design or references.</p>
+          <p class="en">It brings together the YouTube Plus tools and ten filters of its own in a tidy panel. The main switch pauses every filter at once and keeps your tools active, so you can return to the normal view whenever you need it.</p>
+          <p class="en">It runs entirely in the browser, with no account or server. The brand, the website and the product film, in Spanish and English, are made in house.</p>
+          <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>CSS</span><span>Playwright</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://eyver.my/tamiz/" target="_blank" rel="noopener"><span class="es">Ver la web ↗</span><span class="en">Website ↗</span></a>
+          <a href="tamiz/tamiz.zip" download><span class="es">Descargar ZIP ↓</span><span class="en">Download ZIP ↓</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+        <!-- WORK 08 -->
+    <article class="item" id="plano" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-plano">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 08:</span><span>Plano</span></span>
+        <span class="tag"><span class="es">(Catálogo de estilos de video)</span><span class="en">(Video style catalogue)</span></span>
+      </button>
+      <div class="panel" id="p-plano"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/plano/video.mp4" poster="assets/work/plano/video.webp" muted loop playsinline preload="none" aria-label="Plano: a tour of the catalogue, from the filters to a three-style blend"></video></div>
+          <div class="slide"><video src="assets/work/plano/loop-a.mp4" poster="assets/work/plano/loop-a.webp" muted loop playsinline preload="none" aria-label="Plano: filtering by voice-over and by emotion"></video></div>
+          <div class="slide"><video src="assets/work/plano/loop-b.mp4" poster="assets/work/plano/loop-b.webp" muted loop playsinline preload="none" aria-label="Plano: the styles for recorded footage and the detail sheet"></video></div>
+          <div class="slide"><video src="assets/work/plano/loop-c.mp4" poster="assets/work/plano/loop-c.webp" muted loop playsinline preload="none" aria-label="Plano: one emotion, three styles blended"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>Todos los estilos, antes del primer corte.</strong> Plano es el catálogo de estilos de edición de mi flujo de video con IA: 35 estilos, cada uno con su preview en movimiento, para elegir cómo se va a editar un video antes de empezar.</p>
+          <p class="es">Hay 27 estilos de motion graphics y 8 para material grabado: cara a cámara con subtítulos, texto detrás de la persona, podcast en pantalla partida, cortes al ritmo de la música, pantalla guiada, look de cine, troquel y antes y después. Cada ficha dice para qué sirve, qué emoción transmite, su formato y sus etiquetas.</p>
+          <p class="es">Se filtra por tipo de video (anuncio, lanzamiento, voz en off, tutorial, demo, historia), por emoción y por formato. Un botón copia el estilo como prompt listo para pegar con el video, y la sección de mezcla toma el ritmo, las transiciones y la letra de tres estilos que comparten emoción.</p>
+          <p class="es">Cuando la skill de video va a editar, abre el catálogo con un pequeño servidor en Node y espera la elección. Si en cinco minutos no llega, pone un estilo al azar que encaje con el tipo de video, o una mezcla.</p>
+          <p class="es">Es una sola página sin dependencias: los previews son clips de seis segundos que solo se reproducen en pantalla, 1,4 MB en total, y la barra de navegación es de vidrio líquido. El repositorio es privado.</p>
+          <p class="en"><strong>Every editing style, before the first cut.</strong> Plano is the editing style catalogue of my AI video workflow: 35 styles, each with a moving preview, to choose how a video will be edited before the work starts.</p>
+          <p class="en">There are 27 motion graphics styles and 8 for recorded footage: talking head with captions, text behind the speaker, podcast split screen, cuts on the beat, guided screen recording, film look, sticker cut-out and before and after. Each card says what it is for, which emotion it carries, its format and its tags.</p>
+          <p class="en">You filter by type of video (ad, launch, voice-over, tutorial, demo, story), by emotion and by format. One button copies the style as a prompt ready to paste with the video, and the blend section takes the rhythm, the transitions and the type from three styles that share an emotion.</p>
+          <p class="en">When the video skill is about to edit, it opens the catalogue with a small Node server and waits for the pick. If none arrives within five minutes, it applies a random style that fits the type of video, or a blend.</p>
+          <p class="en">It is a single page with no dependencies: previews are six-second clips that only play while on screen, 1.4 MB in total, and the navigation bar is liquid glass. The repository is private.</p>
+          <div class="chips"><span>JavaScript</span><span>Node.js</span><span>CSS</span><span>ffmpeg</span><span>Chrome DevTools Protocol</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="assets/work/plano/video.mp4" target="_blank" rel="noopener"><span class="es">Ver el recorrido ↗</span><span class="en">Watch the tour ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 09 -->
+    <article class="item soon" id="cuadrilla" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-cuadrilla">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 09:</span><span>Cuadrilla</span></span>
+        <span class="tag"><span class="es">(Orquestación multiagente)</span><span class="en">(Multi-agent orchestration)</span></span>
+      </button>
+      <div class="panel" id="p-cuadrilla"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 10 -->
+    <article class="item soon" id="cita" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-cita">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 10:</span><span>Cita</span></span>
+        <span class="tag"><span class="es">(RAG avanzado)</span><span class="en">(Advanced RAG)</span></span>
+      </button>
+      <div class="panel" id="p-cita"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 11 -->
+    <article class="item soon" id="puente" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-puente">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 11:</span><span>Puente</span></span>
+        <span class="tag"><span class="es">(Integración con MCP y APIs)</span><span class="en">(MCP and API integration)</span></span>
+      </button>
+      <div class="panel" id="p-puente"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 12 -->
+    <article class="item soon" id="cauce" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-cauce">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 12:</span><span>Cauce</span></span>
+        <span class="tag"><span class="es">(LLMOps y producción)</span><span class="en">(LLMOps and production)</span></span>
+      </button>
+      <div class="panel" id="p-cauce"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- WORK 13 -->
+    <article class="item soon" id="aduana" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-aduana">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 13:</span><span>Aduana</span></span>
+        <span class="tag"><span class="es">(Seguridad y gobernanza de IA)</span><span class="en">(AI security and governance)</span></span>
+      </button>
+      <div class="panel" id="p-aduana"><div class="inner"><div class="body">
+        <div class="text"><p>COMING SOON</p></div>
+      </div></div></div>
+    </article>
+
+    <!-- PROFILE 01 -->
+    <article class="item" id="about" data-group="profile">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-about">
+        <span class="title"><span><span class="es">Perfil</span><span class="en">Profile</span> 01:</span><span><span class="es">Sobre mí</span><span class="en">About me</span></span></span>
+        <span class="tag"><span class="es">(El ingeniero, Colombia)</span><span class="en">(The engineer, Colombia)</span></span>
+      </button>
+      <div class="panel" id="p-about"><div class="inner"><div class="body">
+        <div class="stats">
+          <div><b>2+</b><span class="es">Años de experiencia</span><span class="en">Years of experience</span></div>
+          <div><b>20+</b><span class="es">Proyectos completados</span><span class="en">Projects completed</span></div>
+          <div><b>10+</b><span class="es">Clientes satisfechos</span><span class="en">Satisfied clients</span></div>
+        </div>
+        <div class="text">
+          <p class="es"><strong>Ingeniero de software centrado en el diseño.</strong> Construyo productos digitales en los que el detalle visual y la ingeniería se exigen por igual. Mi recorrido me dio un método analítico que se nota en la rapidez con la que llego a una solución que funciona.</p>
+          <p class="en"><strong>Design-driven software engineer.</strong> I build digital products where visual detail and engineering are held to the same standard. My background gave me an analytical method, and it shows in how quickly I reach a solution that works.</p>
+          <p class="es">Mi especialidad es el frontend: interfaces claras de usar que cuidan la identidad de cada marca. Cada proyecto se mide por la experiencia que entrega, y el objetivo es ir más allá de lo que pedía el encargo.</p>
+          <p class="en">My specialty is the frontend: interfaces that are clear to use and true to each brand's identity. Every project is measured by the experience it delivers, and the aim is to go beyond what the brief asked for.</p>
+        </div>
+        <div class="links">
+          <a class="es red" href="assets/cv/eyvercv-CV-ES.pdf" data-cv>Ver currículum</a>
+          <a class="es" href="assets/cv/eyvercv-CV-ES.pdf" download="eyvercv-CV-ES.pdf">Descargar CV ↓</a>
+          <a class="en red" href="assets/cv/eyvercv-CV-EN.pdf" data-cv>View resume</a>
+          <a class="en" href="assets/cv/eyvercv-CV-EN.pdf" download="eyvercv-CV-EN.pdf">Download CV ↓</a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- PROFILE 02 -->
+    <article class="item" id="experience" data-group="profile">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-exp">
+        <span class="title"><span><span class="es">Perfil</span><span class="en">Profile</span> 02:</span><span><span class="es">Trayectoria</span><span class="en">Experience</span></span></span>
+        <span class="tag"><span class="es">(El camino, 2022 → hoy)</span><span class="en">(The path, 2022 → now)</span></span>
+      </button>
+      <div class="panel" id="p-exp"><div class="inner"><div class="body">
+        <ul class="list">
+          <li>
+            <span class="when">2025 → <span class="es">Presente</span><span class="en">Present</span></span>
+            <div>
+              <h3><span class="es">Especialista en Front-End &amp; Automatización</span><span class="en">Front-End &amp; Automation Specialist</span></h3>
+              <div class="where">Freelancer.com</div>
+              <p class="es">Desarrollo web basado en datos con scripts de scraping personalizados. Automatización de flujos con LLMs y chatbots inteligentes. Consultoría técnica en estrategias de modernización digital.</p>
+              <p class="en">Data-driven web development with custom scraping scripts. AI &amp; workflow automation embedding LLMs and smart chatbots. Technical consulting for digital modernization strategies.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023 → 2024</span>
+            <div>
+              <h3><span class="es">Especialista en Operaciones Industriales</span><span class="en">Industrial Operations Specialist</span></h3>
+              <div class="where">Setas Colombianas S.A.</div>
+              <p class="es">Optimización de operaciones de llenado de sustrato mediante monitoreo y ajuste fino de maquinaria industrial. Mejora de flujos de producción aplicando estándares rigurosos de control de calidad.</p>
+              <p class="en">Streamlined substrate filling operations by monitoring and fine-tuning industrial machinery. Optimized production workflows enforcing rigorous quality control standards.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2022 → 2023</span>
+            <div>
+              <h3><span class="es">Coach &amp; Desarrollador Web</span><span class="en">Coach &amp; Web Developer</span></h3>
+              <div class="where">Agoge Systems</div>
+              <p class="es">Diseño y desarrollo de plataforma fitness con interfaz inmersiva, animaciones de scroll complejas y diseño responsivo premium. Entrenamiento de clientes optimizando Core Web Vitals e infraestructura AWS.</p>
+              <p class="en">Designed and developed the fitness platform with immersive UI, complex scroll animations and premium responsive design. Coached clients while optimizing Core Web Vitals and AWS infrastructure.</p>
+            </div>
+          </li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <!-- PROFILE 03 -->
+    <article class="item" id="education" data-group="profile">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-edu">
+        <span class="title"><span><span class="es">Perfil</span><span class="en">Profile</span> 03:</span><span><span class="es">Formación</span><span class="en">Education</span></span></span>
+        <span class="tag"><span class="es">(La base, 2023 → 2028)</span><span class="en">(The foundation, 2023 → 2028)</span></span>
+      </button>
+      <div class="panel" id="p-edu"><div class="inner"><div class="body">
+        <ul class="list">
+          <li>
+            <span class="when">2023 → 2028</span>
+            <div>
+              <h3><span class="es">Administración de Empresas (BBA)</span><span class="en">Bachelor of Business Administration (BBA)</span></h3>
+              <div class="where">Católica del Norte Fundación Universitaria</div>
+              <p class="es">Enfoque en finanzas, estrategias de inversión y toma de decisiones basadas en datos.</p>
+              <p class="en">Focus on finance, investment strategies and data-driven decision making.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2025</span>
+            <div>
+              <h3><span class="es">Fundamentos de Ciberseguridad</span><span class="en">Cybersecurity Fundamentals</span></h3>
+              <div class="where">Palo Alto Networks Cybersecurity Academy</div>
+              <p class="es">Defensa de redes, protección de entornos digitales y principios de seguridad.</p>
+              <p class="en">Network defense, digital environment protection and security principles.</p>
+            </div>
+          </li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <!-- PROFILE 04 -->
+    <article class="item" id="skills" data-group="profile">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-skills">
+        <span class="title"><span><span class="es">Perfil</span><span class="en">Profile</span> 04:</span><span><span class="es">Habilidades</span><span class="en">Skills</span></span></span>
+        <span class="tag"><span class="es">(Las herramientas, 6 áreas)</span><span class="en">(The toolset, 6 fields)</span></span>
+      </button>
+      <div class="panel" id="p-skills"><div class="inner"><div class="body">
+        <ul class="list skills">
+          <li><span class="when"><span class="es">Agentes de IA y orquestación</span><span class="en">AI agents &amp; orchestration</span></span><p class="plain"><span>Claude</span><span>OpenAI</span><span>MCP</span><span>n8n</span><span>Make</span></p></li>
+          <li><span class="when"><span class="es">RAG avanzado</span><span class="en">Advanced RAG</span></span><p class="plain"><span>Embeddings</span><span><span class="es">Búsqueda híbrida</span><span class="en">Hybrid search</span></span><span>Reranking</span></p></li>
+          <li><span class="when"><span class="es">Evaluación, seguridad y gobernanza</span><span class="en">Evaluation, security &amp; governance</span></span><p class="plain"><span>Evals</span><span>Guardrails</span><span><span class="es">Observabilidad</span><span class="en">Observability</span></span></p></li>
+          <li><span class="when"><span class="es">Supervisión humana y flujos</span><span class="en">Human oversight &amp; workflows</span></span><p class="plain"><span>Human-in-the-loop</span><span><span class="es">Rediseño de procesos</span><span class="en">Process redesign</span></span></p></li>
+          <li><span class="when"><span class="es">Desarrollo</span><span class="en">Development</span></span><p class="plain"><span>Python</span><span>TypeScript</span><span>SQL</span><span>APIs</span><span>Git</span></p></li>
+          <li><span class="when"><span class="es">Datos y nube</span><span class="en">Data &amp; cloud</span></span><p class="plain"><span>Power BI</span><span>Excel</span><span>SAP</span><span>AWS</span></p></li>
+        </ul>
+      </div></div></div>
+    </article>
+
+    <!-- ARCHIVE 01 -->
+    <article class="item" id="certificates" data-group="archive">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-certs">
+        <span class="title"><span><span class="es">Archivo</span><span class="en">Archive</span> 01:</span><span><span class="es">Credenciales</span><span class="en">Credentials</span></span></span>
+        <span class="tag"><span class="es">(La prueba, 14)</span><span class="en">(The proof, 14)</span></span>
+      </button>
+      <div class="panel" id="p-certs"><div class="inner"><div class="body">
+        <div class="slider" data-captions><div class="track" id="cert-track"></div></div>
+        <div class="cert-caption" aria-live="polite"><b id="cert-title"></b><span id="cert-issuer"></span></div>
+        <div class="text" style="margin-top:16px">
+          <p class="es">Avales académicos y técnicos que respaldan mi experiencia en ingeniería, ciberseguridad y desarrollo. Toca un certificado para verlo completo.</p>
+          <p class="en">Academic and technical credentials backing my experience in engineering, cybersecurity and development. Tap a certificate to view it in full.</p>
+        </div>
+      </div></div></div>
+    </article>
+
+    <!-- CONTACT 01 -->
+    <article class="item" id="contact" data-group="contact">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-contact">
+        <span class="title"><span><span class="es">Contacto</span><span class="en">Contact</span> 01:</span><span><span class="es">Trabajemos juntos</span><span class="en">Let's work together</span></span></span>
+        <span class="tag"><span class="es">(El siguiente paso, hoy)</span><span class="en">(The next step, now)</span></span>
+      </button>
+      <div class="panel" id="p-contact"><div class="inner"><div class="body">
+        <div class="text">
+          <p class="es">Desde Santa Rosa de Osos, Colombia, para marcas con ambición global. Cuéntame qué quieres construir.</p>
+          <p class="en">From Santa Rosa de Osos, Colombia, for brands with global ambitions. Tell me what you want to build.</p>
+        </div>
+        <div class="links">
+          <a href="mailto:eyvercv@gmail.com">eyvercv@gmail.com</a>
+          <a class="red" href="https://wa.me/573127115299" target="_blank" rel="noopener">WhatsApp ↗</a>
+        </div>
+        <form id="contact-form" action="https://formspree.io/f/mgayzwze" method="POST">
+          <label><span>Proyecto</span><input name="project" required data-ph-es="Nombre de tu proyecto" data-ph-en="Your project name"></label>
+          <label><span>Email</span><input name="email" type="email" required data-ph-es="Tu correo electrónico" data-ph-en="Your email"></label>
+          <label><span>Mensaje</span><textarea name="message" required data-ph-es="Cuéntame los detalles técnicos..." data-ph-en="Tell me the technical details..."></textarea></label>
+          <button type="submit"><span class="es">Enviar mensaje</span><span class="en">Send message</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div></div></div>
+    </article>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+  <a href="https://github.com/eyvercv" target="_blank" rel="noopener">GitHub</a>
+  <a href="https://wa.me/573127115299" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="mailto:eyvercv@gmail.com">Email</a>
+  <a href="/">© 2026 eyvercv</a>
+</footer>
+
+<dialog id="viewer">
+  <button class="close" type="button"><span class="es">Cerrar ✕</span><span class="en">Close ✕</span></button>
+  <img alt="">
+</dialog>
+
+<dialog id="cv-viewer" class="cv">
+  <div class="cv-bar">
+    <b><span class="es">Currículum</span><span class="en">Resume</span></b>
+    <span>
+      <a id="cv-download" href="#" download><span class="es">Descargar ↓</span><span class="en">Download ↓</span></a>
+      <button class="close" type="button"><span class="es">Cerrar ✕</span><span class="en">Close ✕</span></button>
+    </span>
+  </div>
+  <div class="cv-pages"></div>
+</dialog>
+
+<script>
+(() => {
+  const html = document.documentElement;
+
+  /* ---------- Idioma ---------- */
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch {} }
+  };
+  const setLang = (lang) => {
+    html.lang = lang;
+    document.querySelectorAll('#tamiz video, #talvoz video').forEach(video => {
+      const src = video.getAttribute('src');
+      const next = src.replace(/(work\/(?:tamiz|talvoz)\/)(?:en\/)?/, lang === 'en' ? '$1en/' : '$1');
+      if (src === next) return;
+      video.src = next;
+      video.poster = next.replace('.mp4', '.webp');
+      if (video === activeVideo) playVideo(video, video.muted === false);
+    });
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    document.querySelectorAll('[data-ph-es]').forEach(el => el.placeholder = el.dataset[lang === 'es' ? 'phEs' : 'phEn']);
+    store.set('lang', lang);
+    renderCaption();
+  };
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  /* ---------- Reloj de Colombia ---------- */
+  const clock = document.getElementById('clock');
+  const tick = () => {
+    const t = new Intl.DateTimeFormat('es-CO', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Bogota' }).format(new Date());
+    clock.textContent = 'SANTA ROSA DE OSOS ' + t;
+  };
+  tick(); setInterval(tick, 20000);
+
+  /* ---------- Filas desplegables (una abierta a la vez) ---------- */
+  const items = [...document.querySelectorAll('.item')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let activeVideo = null;
+  const playVideo = (video, sound) => {
+    if (activeVideo !== video) activeVideo?.pause();
+    activeVideo = video;
+    if (!video) return;
+    video.muted = !sound;
+    video.play().catch(error => {
+      if (activeVideo !== video || error.name !== 'NotAllowedError' || video.muted) return;
+      video.muted = true;
+      video.play().catch(() => {});
+    });
+  };
+  function toggleVideo(video) {
+    if (video.paused || video.muted) {
+      video.closest('.item').dataset.sound = 'true';
+      playVideo(video, true);
+    }
+    else video.pause();
+  }
+  document.querySelectorAll('.slide video').forEach(video => {
+    video.setAttribute('role', 'button');
+    video.tabIndex = -1;
+    video.addEventListener('click', () => toggleVideo(video));
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) activeVideo?.pause();
+  });
+  const navLinks = [...document.querySelectorAll('.nav a[data-group]')];
+  const toggle = (item, { scroll = false, sound = false } = {}) => {
+    const willOpen = !item.classList.contains('open');
+    items.forEach(it => {
+      const on = it === item && willOpen;
+      it.classList.toggle('open', on);
+      it.querySelector('.row').setAttribute('aria-expanded', String(on));
+      if (!on) delete it.dataset.sound;
+    });
+    const first = willOpen && item.querySelector('video');
+    playVideo(null);
+    if (first) {
+      item.dataset.sound = String(sound);
+      item.querySelector('.track').scrollTo({ left: 0, behavior: 'instant' });
+      first.currentTime = 0;
+      if (sound || !reduced.matches) playVideo(first, sound);
+    }
+    navLinks.forEach(a => a.classList.toggle('is-active', willOpen && a.dataset.group === item.dataset.group));
+    setRoute(willOpen ? item.id : '');
+    if (willOpen && scroll) setTimeout(() => item.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+  };
+  items.forEach(it => it.querySelector('.row').addEventListener('click', () => toggle(it, { sound: true })));
+
+  // URL limpia: eyvercv.github.io/plisto (sin #). Abierto como archivo local no se toca la URL.
+  const setRoute = (id) => {
+    if (location.protocol === 'file:') return;
+    history.replaceState(null, '', /^(grabo|alvuelo|tamiz)$/.test(id) ? `/proyectos/${id}/` : '/' + id);
+  };
+  const routeId = () => location.protocol === 'file:' ? '' : decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, ''));
+
+  const openById = (id, sound = false) => {
+    id = id.replace('proyectos/', '');
+    const it = document.getElementById(id);
+    if (it && it.classList.contains('item') && !it.classList.contains('open')) toggle(it, { scroll: true, sound });
+  };
+  document.querySelectorAll('a[href^="/"]').forEach(a => a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href').slice(1);
+    e.preventDefault();
+    if (id) return openById(id, true);
+    // «/»: cierra lo abierto y vuelve arriba
+    const open = items.find(it => it.classList.contains('open'));
+    if (open) toggle(open);
+    setRoute('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }));
+
+  /* ---------- Certificados ---------- */
+  const certs = [
+    ['cert1_aws_ai', 'AWS AI Practitioner', 'AWS AI Practitioner', 'AWS'],
+    ['cert3_palo_alto_foundation', 'Fundamentos de Ciberseguridad', 'Cybersecurity Foundation', 'Palo Alto Networks'],
+    ['cert13_cyber_palo_alto', 'Elementos de Ciberseguridad', 'Cybersecurity Elements', 'Palo Alto Networks'],
+    ['cert2_python_santander', 'Python Básico', 'Basic Python', 'Santander'],
+    ['cert5_ing_informatica', 'Ingeniería Informática', 'Computer Engineering', 'FUCN'],
+    ['cert4_ingles_fucn', 'Inglés B1', 'English B1', 'FUCN'],
+    ['cert14_seguridad_sena', 'Controles y Seguridad', 'Controls & Security', 'SENA'],
+    ['cert6_adm_financiera', 'Administración Financiera', 'Financial Administration', 'FUCN'],
+    ['cert9_tecnico_adm_fucn', 'Procesos Administrativos', 'Administrative Processes', 'FUCN'],
+    ['cert10_rrhh_sena', 'Recursos Humanos', 'Human Resources', 'SENA'],
+    ['cert7_laboral_setas', 'Certificado Laboral', 'Employment Certificate', 'Setas Colombianas'],
+    ['cert8_bachiller_coltem', 'Bachiller Comercial', 'Commercial High School Diploma', 'COLTEM'],
+    ['cert11_biomecanica_enfaf', 'Biomecánica', 'Biomechanics', 'ENFAF'],
+    ['cert12_nutricion_icen', 'Nutrición Deportiva', 'Sports Nutrition', 'ICEN']
+  ];
+  const certTrack = document.getElementById('cert-track');
+  certTrack.innerHTML = certs.map(([f, , en]) =>
+    `<div class="slide contain"><img src="assets/certs/${f}.jpg" alt="${en}" loading="lazy" decoding="async"></div>`).join('');
+  let certIndex = 0;
+  function renderCaption() {
+    const c = certs[certIndex];
+    document.getElementById('cert-title').textContent = html.lang === 'es' ? c[1] : c[2];
+    document.getElementById('cert-issuer').textContent = c[3];
+  }
+
+  /* ---------- Carruseles ---------- */
+  const toneCtx = Object.assign(document.createElement('canvas'), { width: 16, height: 4 }).getContext('2d', { willReadFrequently: true });
+  const posters = new Map();
+  document.querySelectorAll('.slider').forEach(slider => {
+    const track = slider.querySelector('.track');
+    if (!track || track.children.length < 2) return;
+    const slides = track.children;
+    const nav = document.createElement('div');
+    nav.className = 'nav-btns';
+    nav.innerHTML = '<button type="button" aria-label="Anterior">‹</button><button type="button" aria-label="Siguiente">›</button>';
+    slider.appendChild(nav);
+    if (slides.length < 2) nav.style.display = 'none';
+    const current = () => Math.round(track.scrollLeft / track.clientWidth);
+    const go = i => track.scrollTo({ left: ((i + slides.length) % slides.length) * track.clientWidth });
+    const item = slider.closest('.item');
+    let previous = 0;
+    const update = () => {
+      const i = current();
+      if (i !== previous && !slider.hasAttribute('data-captions') && item.classList.contains('open')) {
+        const video = slides[i]?.querySelector('video');
+        if (video) {
+          video.currentTime = 0;
+          playVideo(video, item.dataset.sound === 'true');
+        }
+      }
+      previous = i;
+      if (slider.hasAttribute('data-captions')) { certIndex = i; renderCaption(); }
+      tone();
+    };
+    // Mide la luz del cuadro detrás de las flechas (franja inferior central) y las pone negras o blancas.
+    const tone = () => {
+      const video = slides[current()]?.querySelector('video');
+      if (!video) return;
+      let src = video, w = video.videoWidth, h = video.videoHeight;
+      if (video.readyState < 2) {
+        src = posters.get(video.poster) || posters.set(video.poster, Object.assign(new Image(), { src: video.poster, onload: tone })).get(video.poster);
+        if (!src.complete || !src.naturalWidth) return;
+        w = src.naturalWidth; h = src.naturalHeight;
+      }
+      toneCtx.drawImage(src, w * .4, h * .82, w * .2, h * .18, 0, 0, 16, 4);
+      const d = toneCtx.getImageData(0, 0, 16, 4).data;
+      let sum = 0;
+      for (let k = 0; k < d.length; k += 4) sum += .2126 * d[k] + .7152 * d[k + 1] + .0722 * d[k + 2];
+      nav.classList.toggle('on-light', sum / (d.length / 4) > 150);
+    };
+    slider.querySelectorAll('video').forEach(v => ['loadeddata', 'seeked', 'timeupdate'].forEach(ev => v.addEventListener(ev, () => v === slides[current()]?.querySelector('video') && tone())));
+    nav.children[0].addEventListener('click', () => go(current() - 1));
+    nav.children[1].addEventListener('click', () => go(current() + 1));
+    if (slider.hasAttribute('data-captions')) track.addEventListener('scroll', update, { passive: true });
+    else {
+      let timer;
+      track.addEventListener('scroll', () => {
+        if (item.classList.contains('open') && current() !== previous) activeVideo?.pause();
+        clearTimeout(timer);
+        timer = setTimeout(update, 90);
+      }, { passive: true });
+    }
+    slider.tabIndex = 0;
+    if (slider.querySelector('video')) slider.setAttribute('aria-keyshortcuts', 'Space Enter ArrowLeft ArrowRight');
+    slider.addEventListener('keydown', e => {
+      if (e.target === slider && (e.key === ' ' || e.key === 'Enter')) {
+        const video = slides[current()]?.querySelector('video');
+        if (video) { e.preventDefault(); toggleVideo(video); }
+      }
+      if (e.key === 'ArrowRight') go(current() + 1);
+      if (e.key === 'ArrowLeft') go(current() - 1);
+    });
+    update();
+  });
+
+  /* ---------- Visor ---------- */
+  const viewer = document.getElementById('viewer');
+  document.querySelector('.collapses').addEventListener('click', e => {
+    const img = e.target.closest('.slide.contain img');
+    if (!img || !viewer.showModal) return;
+    viewer.querySelector('img').src = img.src;
+    viewer.querySelector('img').alt = img.alt;
+    viewer.showModal();
+  });
+  viewer.addEventListener('click', e => { if (e.target === viewer || e.target.closest('.close')) viewer.close(); });
+
+  /* ---------- CV: vista previa dentro de la página ---------- */
+  const cvViewer = document.getElementById('cv-viewer');
+  const cvPages = cvViewer.querySelector('.cv-pages');
+  document.querySelectorAll('a[data-cv]').forEach(a => a.addEventListener('click', e => {
+    if (!cvViewer.showModal) return;
+    e.preventDefault();
+    const pdf = a.getAttribute('href');
+    // shortcut: los CV tienen 2 páginas fijas; si cambian, regenerar los .webp y esta lista
+    cvPages.innerHTML = [1, 2].map(n => `<figure><img src="${pdf.replace('.pdf', `-${n}.webp`)}" width="1700" height="2200" alt="${html.lang === 'es' ? 'Currículum, página' : 'Resume, page'} ${n}"><figcaption>${n} / 2</figcaption></figure>`).join('');
+    const dl = document.getElementById('cv-download');
+    dl.href = pdf;
+    dl.setAttribute('download', `eyvercv-CV-${html.lang.toUpperCase()}.pdf`);
+    cvViewer.showModal();
+    cvViewer.scrollTop = 0;
+  }));
+  cvViewer.addEventListener('click', e => { if (e.target.closest('.close')) cvViewer.close(); });
+
+  /* ---------- Formulario: envío a Formspree sin salir de la página ---------- */
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('form-status');
+  const msg = {
+    es: { sending: 'Enviando...', ok: '¡Mensaje recibido! Me pondré en contacto contigo a la brevedad.', err: 'No se pudo enviar. Escríbeme a eyvercv@gmail.com' },
+    en: { sending: 'Sending...', ok: 'Message received! I will get back to you shortly.', err: 'Could not send. Write to eyvercv@gmail.com' }
+  };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const t = msg[html.lang] || msg.en;
+    const data = new FormData(form);
+    data.append('_subject', `${html.lang === 'es' ? 'Proyecto' : 'Project'}: ${data.get('project')}`);
+    const button = form.querySelector('button');
+    button.disabled = true;
+    status.className = 'form-status';
+    status.textContent = t.sending;
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      status.className = 'form-status ok';
+      status.textContent = t.ok;
+    } catch {
+      status.className = 'form-status err';
+      status.textContent = t.err;
+    } finally {
+      button.disabled = false;
+    }
+  });
+
+  /* ---------- Inicio ---------- */
+  const saved = store.get('lang');
+  setLang(saved || 'en');
+  // Enlaces antiguos con # (eyvercv.github.io/#plisto) pasan a la ruta limpia
+  const start = location.hash ? location.hash.slice(1) : routeId();
+  if (start) { openById(start); if (location.hash) setRoute(document.getElementById(start)?.classList.contains('item') ? start : ''); }
+})();
+</script>
+<script src="assets/cubo.js" defer></script>
+</body>
+</html>

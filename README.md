@@ -35,6 +35,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 05 · Alvuelo | [`/proyectos/alvuelo/`](https://eyver.my/proyectos/alvuelo/) |
 | Work | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Work | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
+| Work | 08 · Plano | [`/plano`](https://eyver.my/plano) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -86,6 +87,8 @@ The site is one static page with no build step and no framework. Each section op
 **06 · [Talvoz](https://talvoz.web.app/)** · A browser studio for speech synthesis and dubbing with WAV and SRT export.
 
 **07 · [Tamiz](https://eyver.my/tamiz/)** · A Chrome and Edge extension that filters distractions on YouTube.
+
+**08 · [Plano](https://eyver.my/plano)** · A catalogue of 35 video editing styles with previews, filters by type and emotion, and a picker for the video skill. Private repository.
 
 Each project includes a 20-second film and three clips.
 
