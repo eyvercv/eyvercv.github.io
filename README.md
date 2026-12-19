@@ -36,6 +36,7 @@ The site is one static page with no build step and no framework. Each section op
 | Work | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Work | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
 | Work | 08 · Plano | [`/proyectos/plano`](https://eyver.my/proyectos/plano) |
+| Work | 09 · Funda | [`/funda`](https://eyver.my/funda) |
 | Profile | 01 · About me | [`/about`](https://eyver.my/about) |
 | Profile | 02 · Experience | [`/experience`](https://eyver.my/experience) |
 | Profile | 03 · Education | [`/education`](https://eyver.my/education) |
@@ -90,9 +91,13 @@ The site is one static page with no build step and no framework. Each section op
 
 **08 · [Plano](https://eyver.my/plano)** · A catalogue of 35 video editing styles with previews, filters by type and emotion, and a picker for the video skill. Private repository.
 
-Each project includes a 20-second film and three clips.
+**09 · [Funda](https://funda-musica.web.app/)** · A web music player that searches several catalogues at once, downloads through a local Python engine and plays offline with synchronised lyrics. Private repository.
+
+Projects 01 to 08 include a film of about 20 seconds and three clips; Funda has three clips.
 
 *Big Buck Bunny* © 2008, [Blender Foundation](https://www.bigbuckbunny.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+*Monkeys Spinning Monkeys*, *Sneaky Snitch*, *Carefree*, *Local Forecast - Elevator*, *Fluffing a Duck*, *Scheming Weasel* · Kevin MacLeod, [incompetech.com](https://incompetech.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Design
 

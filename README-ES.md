@@ -36,6 +36,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 | Trabajos | 06 · Talvoz | [`/talvoz/`](https://eyver.my/talvoz/) |
 | Trabajos | 07 · Tamiz | [`/proyectos/tamiz/`](https://eyver.my/proyectos/tamiz/) |
 | Trabajos | 08 · Plano | [`/proyectos/plano`](https://eyver.my/proyectos/plano) |
+| Trabajos | 09 · Funda | [`/funda`](https://eyver.my/funda) |
 | Perfil | 01 · Sobre mí | [`/about`](https://eyver.my/about) |
 | Perfil | 02 · Trayectoria | [`/experience`](https://eyver.my/experience) |
 | Perfil | 03 · Formación | [`/education`](https://eyver.my/education) |
@@ -90,9 +91,13 @@ El sitio es una sola página estática, sin compilación ni framework. Cada secc
 
 **08 · [Plano](https://eyver.my/plano)** · Catálogo de 35 estilos de edición de video con preview, filtros por tipo y emoción, y selector para la skill de video. Repositorio privado.
 
-Cada ficha incluye una película de 20 segundos y tres clips.
+**09 · [Funda](https://funda-musica.web.app/)** · Reproductor de música web que busca en varios catálogos a la vez, descarga con un motor local en Python y suena sin conexión con la letra sincronizada. Repositorio privado.
+
+Las fichas 01 a 08 incluyen una película de unos 20 segundos y tres clips; Funda lleva tres clips.
 
 *Big Buck Bunny* © 2008, [Blender Foundation](https://www.bigbuckbunny.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+*Monkeys Spinning Monkeys*, *Sneaky Snitch*, *Carefree*, *Local Forecast - Elevator*, *Fluffing a Duck*, *Scheming Weasel* · Kevin MacLeod, [incompetech.com](https://incompetech.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Diseño
 
